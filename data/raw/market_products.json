@@ -1,169 +1,81 @@
 [
   {
-    "name": "Keenetic Hopper KN-3811 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-kn-3811-3000-mbps-fiyati,907286655.html",
-    "price": "4.622,39 TL",
-    "image_url": "https://cdn.akakce.com/x/keenetic/keenetic-kn-3811-3000-mbps.jpg",
+    "name": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be230-5-port-3600-mbps-fiyati,739796220.html",
+    "price": "2.813,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-be230-5-port-3600-mbps.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "TP-Link Archer AX55 AX3000 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax55-ax3000-4-port-3000-mpbs-fiyati,1993732232.html",
-    "price": "3.199,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax55-ax3000-4-port-3000-mpbs.jpg",
+    "name": "TP-Link Archer AX12 AX1500 1500 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax12-ax1500-1500-mbps-fiyati,211595945.html",
+    "price": "1.439,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax12-ax1500-1500-mbps.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Xiaomi Mi 4A Router",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-mi-4a-fiyati,518094702.html",
-    "price": "1.168,75 TL",
-    "image_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-mi-4a.jpg",
+    "name": "TP-Link Deco E4 1200 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-2-li-fiyati,516665080.html",
+    "price": "2.999,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-e4-1200-mbps-2-li.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus RT-BE92U 4 Port 9700 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-be92u-4-port-9700-mbps-fiyati,741925415.html",
+    "price": "10.449,66 TL",
+    "image_url": "https://cdn.akakce.com/x/asus/asus-rt-be92u-4-port-9700-mbps.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Archer AX53 3000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax53-3000-mbps-fiyati,1804407884.html",
+    "price": "1.999,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax53-3000-mbps.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco E4 1200 Mbps 3'lü Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-3-lu-fiyati,516665079.html",
+    "price": "3.880,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-e4-1200-mbps-3-lu.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco X50 3000 Mbps 3'lü Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-3-lu-fiyati,30347628.html",
+    "price": "11.723,80 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-x50-3000-mbps-3-lu.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
     "name": "TP-Link Deco BE65 9300 Mbps 2'li Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be65-11000-mbps-2-li-fiyati,652389804.html",
-    "price": "17.099,00 TL",
+    "price": "18.095,75 TL",
     "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-be65-11000-mbps-2-li.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "TP-Link Archer AX23 4 Port 1800 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax23-port-1800-mbps-fiyati,2017808884.html",
-    "price": "2.119,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax23-port-1800-mbps.jpg",
+    "name": "Huawei WiFi BE3 Pro 3600 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-huawei-wifi-be3-pro-3600-mbps-fiyati,1080496165.html",
+    "price": "2.699,00 TL",
+    "image_url": "https://cdn.akakce.com/x/huawei/huawei-wifi-be3-pro-3600-mbps.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Asus ROG Rapture GT-BE98 25000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt-be98-25000-mbps-fiyati,505626319.html",
-    "price": "29.499,00 TL",
-    "image_url": "https://cdn.akakce.com/x/asus/asus-rog-rapture-gt-be98-25000-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer Air R5 2 Port 2976 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-air-r5-2-port-2976-mbps-fiyati,792623680.html",
-    "price": "1.719,57 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-air-r5-2-port-2976-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Xiaomi AX3000T 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-ax3000t-4-port-3000-mbps-fiyati,710182094.html",
-    "price": "5.549,00 TL",
-    "image_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-ax3000t-4-port-3000-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-BE88U 10 Port 7200 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-be88u-10-port-7200-mbps-fiyati,741925575.html",
-    "price": "16.599,00 TL",
-    "image_url": "https://cdn.akakce.com/x/asus/asus-rt-be88u-10-port-7200-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ROG Rapture GT-BE98 Pro Edition 20 20000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt-be98-pro-edition-20-20000-mbps-fiyati,1605072188.html",
-    "price": "39.099,08 TL",
-    "image_url": "https://cdn.akakce.com/x/asus/asus-rog-rapture-gt-be98-pro-edition-20-20000-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus TUF Gaming BE9400 9400 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-tuf-gaming-be9400-9400-mbps-fiyati,1285760176.html",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/asus/asus-tuf-gaming-be9400-9400-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik RB5009UG+S+IN 8 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb5009ug-s-in-8-port-fiyati,619951349.html",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/mikrotik/mikrotik-rb5009ug-s-in-8-port.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco BE85 19000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be85-19000-mbps-fiyati,293817333.html",
-    "price": "400 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-be85-19000-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik hEX Refresh E50UG 5 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-hex-refresh-e50ug-5-port-fiyati,932443290.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/mikrotik/mikrotik-hex-refresh-e50ug-5-port.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Keenetic Racer KN-4010 2 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-racer-kn-4010-2-port-3000-mbps-fiyati,1349908810.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/keenetic/keenetic-racer-kn-4010-2-port-3000-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer GE550 BE9300 5 Port 9300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ge550-be9300-5-port-9300-mbps-fiyati,1158698504.html",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ge550-be9300-5-port-9300-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mercusys MR47BE 4 Port 9300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mercusys-mr47be-4-port-9300-mbps-fiyati,1460960164.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-mr47be-4-port-9300-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco X55 3000 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x55-3000-mbps-3-lu-fiyati,1566689100.html",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-x55-3000-mbps-3-lu.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer AX73 4 Port 5400 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax73-4-port-5400-mbps-fiyati,1064263771.html",
-    "price": "200 TL",
-    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fwebdenal.s3.amazonaws.com%2fcatalog_original%2f1029792.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mercusys Halo H80X 3000 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mercusys-halo-h80x-3-lu-3000-mbps-fiyati,96719761.html",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-halo-h80x-3-lu-3000-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Keenetic Giga KN-1010-01TR 1300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-giga-kn-1010-01tr-1300-mbps-fiyati,534755936.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/keenetic/keenetic-giga-kn-1010-01tr-1300-mbps.jpg",
+    "name": "TP-Link Deco X10 1500 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x10-1500-mbps-2-li-fiyati,717511888.html",
+    "price": "5.250,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-x10-1500-mbps-2-li.jpg",
     "source": "Akakce",
     "category": "router"
   },
@@ -194,7 +106,7 @@
   {
     "name": "Mercusys Halo H32G 1200 Mbps 3'lü Router",
     "link": "https://www.akakce.com/router/en-ucuz-mercusys-halo-h32g-1200-mbps-3-lu-fiyati,1154234477.html",
-    "price": "3.728,18 TL",
+    "price": "3.538,82 TL",
     "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-halo-h32g-1200-mbps-3-lu.jpg",
     "source": "Akakce",
     "category": "router"
@@ -202,7 +114,7 @@
   {
     "name": "Mercusys Halo H32G 1200 Mbps 2'li Router",
     "link": "https://www.akakce.com/router/en-ucuz-mercusys-halo-h32g-1200-mbps-2-li-fiyati,1154234476.html",
-    "price": "2.558,64 TL",
+    "price": "2.563,42 TL",
     "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-halo-h32g-1200-mbps-2-li.jpg",
     "source": "Akakce",
     "category": "router"
@@ -218,62 +130,70 @@
   {
     "name": "Cudy M1200 2 Port 1167 Mbps 2'li Router",
     "link": "https://www.akakce.com/router/en-ucuz-cudy-m1200-2-port-1167-mbps-2-li-fiyati,757925858.html",
-    "price": "2.909,00 TL",
+    "price": "2.919,00 TL",
     "image_url": "https://cdn.akakce.com/x/cudy/cudy-m1200-2-port-1167-mbps-2-li.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco E4 1200 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-3-lu-fiyati,516665079.html",
-    "price": "4.399,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-e4-1200-mbps-3-lu.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
     "name": "Dahua AC12 4 Port 1200 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-dahua-ac12-4-port-1200-mbps-fiyati,1098608023.html",
-    "price": "1.503,14 TL",
+    "price": "1.509,11 TL",
     "image_url": "https://cdn.akakce.com/x/dahua/dahua-ac12-4-port-1200-mbps.jpg",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Cudy M1200 2 Port 1167 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-cudy-m1200-2-port-1167-mbps-fiyati,258057915.html",
-    "price": "1.624,00 TL",
-    "image_url": "https://cdn.akakce.com/x/cudy/cudy-m1200-2-port-1167-mbps.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
     "name": "TP-Link Archer BE220 4 Port 3600 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be220-4-port-3600-mbps-fiyati,1027807252.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be230-5-port-3600-mbps-fiyati,739796220.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer AX12 AX1500 1500 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax12-ax1500-1500-mbps-fiyati,211595945.html",
-    "price": "",
-    "image_url": "",
+    "price": "2.275,67 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-be220-4-port-3600-mbps.jpg",
     "source": "Akakce",
     "category": "router"
   },
   {
     "name": "Keenetic Titan BE7200 Mesh KN-1812 4 Port 7200 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-keenetic-titan-be7200-mesh-kn-1812-4-port-7200-mbps-fiyati,1071357640.html",
+    "price": "12.999,00 TL",
+    "image_url": "https://cdn.akakce.com/x/keenetic/keenetic-titan-be7200-mesh-kn-1812-4-port-7200-mbps.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Archer AX55 AX3000 4 Port 3000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax55-ax3000-4-port-3000-mpbs-fiyati,1993732232.html",
+    "price": "3.882,75 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax55-ax3000-4-port-3000-mpbs.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco M4 1200 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m4-2-li-1200-mbps-fiyati,475233050.html",
+    "price": "4.299,00 TL",
+    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fn11scdn.akamaized.net%2fa1%2f1024%2felektronik%2faccess-point-router%2ftp-link-deco-m4-1200-mbps-5-ghz-wi-fi-mesh-sistemi-2li__1466749871358452.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco BE25 3600 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be25-3600-mbps-2-li-fiyati,860401149.html",
+    "price": "10.383,91 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-be25-3600-mbps-2-li.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Xiaomi Mi 4A Router",
+    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-mi-4a-fiyati,518094702.html",
+    "price": "1.239,00 TL",
+    "image_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-mi-4a.jpg",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Keenetic Hopper KN-3811 4 Port 3000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-keenetic-kn-3811-3000-mbps-fiyati,907286655.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -288,46 +208,6 @@
     "category": "router"
   },
   {
-    "name": "TP-Link Deco M4 1200 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m4-2-li-1200-mbps-fiyati,475233050.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco E4 1200 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-2-li-fiyati,516665080.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-BE92U 4 Port 9700 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-be92u-4-port-9700-mbps-fiyati,741925415.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco BE25 3600 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be25-3600-mbps-2-li-fiyati,860401149.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer AX53 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax53-3000-mbps-fiyati,1804407884.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "TP-Link Deco X50 3000 Mbps 2'li Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-wifi-6-mesh-sistemi-2-li-fiyati,1714246268.html",
     "price": "",
@@ -336,8 +216,8 @@
     "category": "router"
   },
   {
-    "name": "TP-Link Deco X50 3000 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-3-lu-fiyati,30347628.html",
+    "name": "TP-Link Archer AX23 4 Port 1800 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax23-port-1800-mbps-fiyati,2017808884.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -368,14 +248,6 @@
     "category": "router"
   },
   {
-    "name": "Huawei WiFi BE3 Pro 3600 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-huawei-wifi-be3-pro-3600-mbps-fiyati,1080496165.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Keenetic Hero KN-1012 3000 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-keenetic-hero-kn-1012-3000-mbps-fiyati,939369190.html",
     "price": "",
@@ -392,16 +264,16 @@
     "category": "router"
   },
   {
-    "name": "TP-Link Deco X10 1500 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x10-1500-mbps-2-li-fiyati,717511888.html",
+    "name": "Xiaomi AX1500 4 Port 1500 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-ax1500-4-port-1500-mbps-fiyati,710187505.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Xiaomi AX1500 4 Port 1500 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-ax1500-4-port-1500-mbps-fiyati,710187505.html",
+    "name": "Asus ROG Rapture GT-BE98 25000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt-be98-25000-mbps-fiyati,505626319.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -426,6 +298,14 @@
   {
     "name": "TP-Link Deco X10 1500 Mbps 3'lü Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x10-1500-mbps-3-lu-fiyati,494439972.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Archer Air R5 2 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-air-r5-2-port-2976-mbps-fiyati,792623680.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -504,96 +384,64 @@
     "category": "router"
   },
   {
-    "name": "Keenetic Hopper KN-3811 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-kn-3811-3000-mbps-fiyati,907286655.html",
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "TP-Link Archer AX55 AX3000 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax55-ax3000-4-port-3000-mpbs-fiyati,1993732232.html",
+    "name": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be230-5-port-3600-mbps-fiyati,739796220.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Xiaomi Mi 4A Router",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-mi-4a-fiyati,518094702.html",
+    "name": "TP-Link Archer AX12 AX1500 1500 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax12-ax1500-1500-mbps-fiyati,211595945.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "TP-Link Deco BE65 9300 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be65-11000-mbps-2-li-fiyati,652389804.html",
+    "name": "TP-Link Deco E4 1200 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-2-li-fiyati,516665080.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "TP-Link Archer AX23 4 Port 1800 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax23-port-1800-mbps-fiyati,2017808884.html",
+    "name": "Asus RT-BE92U 4 Port 9700 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-be92u-4-port-9700-mbps-fiyati,741925415.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Asus RT-BE88U 10 Port 7200 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-be88u-10-port-7200-mbps-fiyati,741925575.html",
+    "name": "TP-Link Archer AX53 3000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax53-3000-mbps-fiyati,1804407884.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Xiaomi AX3000T 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-ax3000t-4-port-3000-mbps-fiyati,710182094.html",
+    "name": "Huawei WiFi BE3 Pro 3600 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-huawei-wifi-be3-pro-3600-mbps-fiyati,1080496165.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "Asus TUF Gaming BE9400 9400 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-tuf-gaming-be9400-9400-mbps-fiyati,1285760176.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik RB5009UG+S+IN 8 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb5009ug-s-in-8-port-fiyati,619951349.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco BE85 19000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be85-19000-mbps-fiyati,293817333.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik hEX Refresh E50UG 5 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-hex-refresh-e50ug-5-port-fiyati,932443290.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Keenetic Racer KN-4010 2 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-racer-kn-4010-2-port-3000-mbps-fiyati,1349908810.html",
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -810,14 +658,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -1120,6 +960,22 @@
     "category": "router"
   },
   {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "iPhone 17",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
     "price": "",
@@ -1330,14 +1186,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -1640,6 +1488,22 @@
     "category": "router"
   },
   {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "iPhone 17",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
     "price": "",
@@ -1850,14 +1714,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -2160,6 +2016,22 @@
     "category": "router"
   },
   {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "iPhone 17",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
     "price": "",
@@ -2370,14 +2242,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -2680,6 +2544,22 @@
     "category": "router"
   },
   {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "iPhone 17",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
     "price": "",
@@ -2890,14 +2770,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -3200,6 +3072,22 @@
     "category": "router"
   },
   {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "iPhone 17",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
     "price": "",
@@ -3410,22 +3298,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Zte Zxhn H3600 5Ghz Süperonline \"802.11Ax\" Home Gatawey Fiber Wan/Router",
-    "link": "https://www.akakce.com/router/en-ucuz-zte-zxhn-h3600-5ghz-superonline-802-11ax-home-gatawey-fiber-wan-fiyati,825061828.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -3680,6 +3552,14 @@
     "category": "router"
   },
   {
+    "name": "Mikrotik HAP AX Lite L41G-2AXD Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-hap-ax-lite-l41g-2axd-fiyati,505468663.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
     "price": "",
@@ -3714,6 +3594,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -3930,22 +3826,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik HAP AX Lite L41G-2AXD Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-hap-ax-lite-l41g-2axd-fiyati,505468663.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4136,14 +4016,6 @@
     "category": "router"
   },
   {
-    "name": "Mercusys Halo H50G 3 Port 1900 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mercusys-tp-link-mercusys-halo-h50g-1900mbps-mesh-menzil-genisletici-uclu-paket-fiyati,1593997181.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Tenda W30E 4 Port 3000 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tenda-w30e-4-port-3000-mbps-fiyati,1184220060.html",
     "price": "",
@@ -4168,14 +4040,6 @@
     "category": "router"
   },
   {
-    "name": "Mercusys MR50G 2 Port 1900 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mr50g-2-port-1900-mbps-fiyati,926424987.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "TP-Link Archer AX55 Pro AX3000 5 Port 3000 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax55-pro-ax3000-5-port-3000-mbps-fiyati,908265021.html",
     "price": "",
@@ -4194,6 +4058,30 @@
   {
     "name": "Airties AIR-4820 2 Port 1750 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-airties-air-4820-2-port-1750-mbps-fiyati,6728752.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Mercusys Halo E85X 2 Port 3000 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mercusys-halo-e85x-2-port-3000-mbps-2-li-fiyati,1719438181.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "D-Link DSL-G241GE/E Kablosuz Dual Band AC1200 Vdsl/adsl2+ Modem Router - Beyaz",
+    "link": "https://www.akakce.com/router/en-ucuz-d-link-dsl-g241ge-e-kablosuz-dual-band-ac1200-vdsl-adsl2-modem-beyaz-fiyati,1563865183.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Archer AX6000 8 Port 6000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax6000-8-port-6000-mbps-fiyati,556662020.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4234,6 +4122,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4456,48 +4360,8 @@
     "category": "router"
   },
   {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mercusys Halo E85X 2 Port 3000 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mercusys-halo-e85x-2-port-3000-mbps-2-li-fiyati,1719438181.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "D-Link DSL-G241GE/E Kablosuz Dual Band AC1200 Vdsl/adsl2+ Modem Router - Beyaz",
-    "link": "https://www.akakce.com/router/en-ucuz-d-link-dsl-g241ge-e-kablosuz-dual-band-ac1200-vdsl-adsl2-modem-beyaz-fiyati,1563865183.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer AX6000 8 Port 6000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax6000-8-port-6000-mbps-fiyati,556662020.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Tenda ME3 PRO 3600 Mbps 2'li Router",
     "link": "https://www.akakce.com/router/en-ucuz-tenda-me3-pro-3600-mbps-2-li-fiyati,1722651968.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik CCR2004-16G-2S+ 16 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-ccr2004-16g-2s-16-port-fiyati,973142018.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4538,14 +4402,6 @@
   {
     "name": "Mikrotik Hex RB750GR3 Router",
     "link": "https://www.akakce.com/router/en-ucuz-mikrotik-hex-rb750gr3-fiyati,1047371053.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "GL.iNet GL-MT300N-V2 1 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-gl-inet-gl-mt300n-v2-1-port-300-mbps-fiyati,504805252.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4632,24 +4488,8 @@
     "category": "router"
   },
   {
-    "name": "Asus ExpertWiFi EBR63 4 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-expertwifi-ebr63-4-port-3000-mbps-fiyati,470483674.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Tenda ME6 PRO 5100 Mbps 3'lü Router",
     "link": "https://www.akakce.com/router/en-ucuz-tenda-me6-pro-5100-mbps-3-lu-fiyati,1722793531.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Archer BE800 4 Port 19000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be800-4-port-19000-mbps-fiyati,1613311590.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4712,6 +4552,70 @@
     "category": "router"
   },
   {
+    "name": "Tenda ME3 PRO 3600 Mbps 3'lü Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tenda-me3-pro-3600-mbps-3-lu-fiyati,1723645853.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Tenda ME6 PRO 5100 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tenda-me6-pro-5100-mbps-2-li-fiyati,1722793644.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "MSI Roamii BE Lite 5000 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-msi-roamii-be-lite-5000-mbps-2-li-fiyati,1094840332.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco X20 1800 Mbps 3'lü Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x20-3-lu-1800-mbps-fiyati,1064500606.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Imou HR300 4 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-imou-hr300-4-port-300-mbps-fiyati,967124286.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus RT-AX82U 4 Port 5400 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax82u-4-port-5400-mbps-fiyati,784791096.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus RT-AC51 4 Port 750 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ac51-4-port-750-mbps-fiyati,708160993.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "AVENIR AV-4G-RTR 20Watt Güneş Enerjili Solar 4G Wifi İnternet Dağıtıcı Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-avenir-av-4g-rtr-20watt-gunes-enerjili-solar-4g-wifi-internet-dagitici-port-fiyati,1786551952.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
     "price": "",
@@ -4746,6 +4650,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -4962,78 +4882,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Tenda ME3 PRO 3600 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tenda-me3-pro-3600-mbps-3-lu-fiyati,1723645853.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Tenda ME6 PRO 5100 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tenda-me6-pro-5100-mbps-2-li-fiyati,1722793644.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "MSI Roamii BE Lite 5000 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-msi-roamii-be-lite-5000-mbps-2-li-fiyati,1094840332.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco X20 1800 Mbps 3'lü Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x20-3-lu-1800-mbps-fiyati,1064500606.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Imou HR300 4 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-imou-hr300-4-port-300-mbps-fiyati,967124286.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-AX82U 4 Port 5400 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax82u-4-port-5400-mbps-fiyati,784791096.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-AC51 4 Port 750 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ac51-4-port-750-mbps-fiyati,708160993.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "AVENIR AV-4G-RTR 20Watt Güneş Enerjili Solar 4G Wifi İnternet Dağıtıcı Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-avenir-av-4g-rtr-20watt-gunes-enerjili-solar-4g-wifi-internet-dagitici-port-fiyati,1786551952.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -5224,6 +5072,70 @@
     "category": "router"
   },
   {
+    "name": "Mikrotik CCR1016-12S-1S+ Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-ccr1016-12s-1s-fiyati,571490954.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco S7 1900 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-s7-1900-mbps-1-li-fiyati,285347907.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Everest EWR-N500 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-everest-ewr-n500-300-mbps-fiyati,64864100.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Xiaomi DVB4314GL AX3200 4 Port 3200 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-dvb4314gl-ax3200-4-port-3200-mbps-fiyati,2015585066.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Tenda G300-F 6 Port 2500 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tenda-g300-f-6-port-2500-mbps-fiyati,1741474354.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy M3000 2.0 3000 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-m3000-2-0-3000-mbps-2-li-fiyati,1724595181.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ROG Rapture GT-BN98 Pro 4 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt-bn98-pro-4-port-fiyati,1603179403.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Huawei WiFi Mesh X3 Pro 3600 Mbps 300 m2 Router",
+    "link": "https://www.akakce.com/router/en-ucuz-huawei-wifi-mesh-x3-pro-3600-mbps-300-m2-fiyati,1434275963.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
     "price": "",
@@ -5258,6 +5170,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -5474,78 +5402,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik CCR1016-12S-1S+ Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-ccr1016-12s-1s-fiyati,571490954.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco S7 1900 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-s7-1900-mbps-1-li-fiyati,285347907.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Everest EWR-N500 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-everest-ewr-n500-300-mbps-fiyati,64864100.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Xiaomi DVB4314GL AX3200 4 Port 3200 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-dvb4314gl-ax3200-4-port-3200-mbps-fiyati,2015585066.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Tenda G300-F 6 Port 2500 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tenda-g300-f-6-port-2500-mbps-fiyati,1741474354.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Cudy M3000 2.0 3000 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-cudy-m3000-2-0-3000-mbps-2-li-fiyati,1724595181.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ROG Rapture GT-BN98 Pro 4 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt-bn98-pro-4-port-fiyati,1603179403.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Huawei WiFi Mesh X3 Pro 3600 Mbps 300 m2 Router",
-    "link": "https://www.akakce.com/router/en-ucuz-huawei-wifi-mesh-x3-pro-3600-mbps-300-m2-fiyati,1434275963.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -5744,6 +5600,62 @@
     "category": "router"
   },
   {
+    "name": "Ruijie Reyee RG-EW6000GX 6000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-ruijie-reyee-rg-ew6000gx-6000-mbps-fiyati,1764559219.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Huawei Modem Ax3 Dual, 128 MB Ram, Hızlı Büküm, Beyaz",
+    "link": "https://www.akakce.com/router/en-ucuz-huawei-modem-ax3-dual-128-mb-ram-hizli-bukum-beyaz-fiyati,1577885704.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus RT-AX68U 2700 Mbps 4 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax68u-2700-mbps-4-port-fiyati,1051330879.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Buffalo Aırstatıon 1750 Ac1750 Dual Band Ev Ofis Tipi Gigabit Router",
+    "link": "https://www.akakce.com/router/en-ucuz-buffalo-airstation-1750-ac1750-dual-band-ev-ofis-tipi-gigabit-fiyati,993258782.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Mikrotik RB750P-PBR2 4 Port Dış Mekan Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb750p-pbr2-dis-mekan-fiyati,822383461.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Ubiquiti Edge Point EP-R8 8 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-ubiquiti-edge-point-ep-r8-8-port-fiyati,474513255.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ROG Rapture GT6 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt6-2-li-fiyati,377036477.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
     "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
     "price": "",
@@ -5778,6 +5690,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -5994,70 +5922,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Ruijie Reyee RG-EW6000GX 6000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-ruijie-reyee-rg-ew6000gx-6000-mbps-fiyati,1764559219.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Huawei Modem Ax3 Dual, 128 MB Ram, Hızlı Büküm, Beyaz",
-    "link": "https://www.akakce.com/router/en-ucuz-huawei-modem-ax3-dual-128-mb-ram-hizli-bukum-beyaz-fiyati,1577885704.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-AX68U 2700 Mbps 4 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax68u-2700-mbps-4-port-fiyati,1051330879.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Buffalo Aırstatıon 1750 Ac1750 Dual Band Ev Ofis Tipi Gigabit Router",
-    "link": "https://www.akakce.com/router/en-ucuz-buffalo-airstation-1750-ac1750-dual-band-ev-ofis-tipi-gigabit-fiyati,993258782.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik RB750P-PBR2 4 Port Dış Mekan Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb750p-pbr2-dis-mekan-fiyati,822383461.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Ubiquiti Edge Point EP-R8 8 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-ubiquiti-edge-point-ep-r8-8-port-fiyati,474513255.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ROG Rapture GT6 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt6-2-li-fiyati,377036477.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -6128,14 +5992,6 @@
     "category": "router"
   },
   {
-    "name": "Dark Rangemax WRT306 DK-NT-WRT306 Router",
-    "link": "https://www.akakce.com/router/en-ucuz-dark-rangemax-wrt306-802-11n-300mbit-2-x-5dbi-antenli-3x-ethernet-repeater-dk-nt-wrt306-fiyati,1103959787.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Ruijie Reyee RG-EG105G-P V2 5 Port Router",
     "link": "https://www.akakce.com/router/en-ucuz-ruijie-reyee-rg-eg105g-p-v2-5-port-fiyati,1093239724.html",
     "price": "",
@@ -6192,14 +6048,6 @@
     "category": "router"
   },
   {
-    "name": "TP-Link Archer C5400X 8 Port 5300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-c5400x-8-port-5300-mbps-fiyati,429643750.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Keenetic KN-2311-01-EU AX1800 Mesh 1800 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-keenetic-kn-2311-01-eu-ax1800-mesh-1800-mbps-fiyati,367035855.html",
     "price": "",
@@ -6240,288 +6088,8 @@
     "category": "router"
   },
   {
-    "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "D-Link N300 DIR-612M 2 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-d-link-n300-dir-612m-2-port-300-mbps-fiyati,1463694959.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link TL-WR840N 4 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-tl-wr840n-4-port-300-mbps-fiyati,3190128.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mercusys MW301R 2 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mercusys-mw-mw301r-2-port-300-mbps-fiyati,508320880.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mercusys MW302R 2 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 17",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 17 Pro Max",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-pro-max-fiyati,370526315.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 17 Pro",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-pro-fiyati,370526308.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 13",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-13-fiyati,1101115595.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Samsung S25",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s25-fiyati,2095843206.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Samsung Z Fold 8",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-z-fold-8-fiyati,1147249552.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 14",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-14-fiyati,1411233953.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Samsung S25 Ultra",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s25-ultra-fiyati,651960345.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Samsung S26",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s26-fiyati,657198191.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 14 Pro Max",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-14-pro-max-fiyati,1411234580.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Poco X8 Pro",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-poco-x8-pro-fiyati,1140705980.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 18 Pro",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-18-pro-fiyati,1031895857.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 18 Pro Max",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-18-pro-max-fiyati,1372271372.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone Duo",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-duo-fiyati,1704447546.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "AirPods Pro 3. Nesil",
-    "link": "https://www.akakce.com/bluetooth-kulaklik/en-ucuz-airpods-pro-3-nesil-fiyati,886427596.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Apple Watch 12",
-    "link": "https://www.akakce.com/akilli-saat/en-ucuz-apple-watch-series-12-fiyati,1593319516.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "AirPods 5. Nesil",
-    "link": "https://www.akakce.com/bluetooth-kulaklik/en-ucuz-airpods-5-nesil-fiyati,1686231232.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Samsung S26 Ultra",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s26-ultra-fiyati,905288931.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Apple Watch Ultra 4",
-    "link": "https://www.akakce.com/akilli-saat/en-ucuz-apple-watch-ultra-4-fiyati,1433336436.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Dyson Airwrap",
-    "link": "https://www.akakce.com/sac-sekillendirme-seti/en-ucuz-dyson-airwrap-complete-uzun-multi-styler-sac-sekillendirme-seri-fiyati,9502265.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 530",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-530-unisex-fiyati,2038198368.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 15 Pro",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-15-pro-fiyati,1745758200.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 15",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-15-fiyati,1745758198.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Samsung S24",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s24-fiyati,176112489.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 16",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-fiyati,233850107.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 16 Pro",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-fiyati,760848471.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "iPhone 16 Pro Max",
-    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mercusys Ac10 1167 Mbps Ac1200 Kablosuz Çift Bant Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mercusys-ac10-1167-mbps-ac1200-kablosuz-cift-bant-fiyati,1813506887.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Asus ZenWiFi AX XT8 B-1-PK 6000 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-ax-xt8-b-1-pk-6000-mbps-fiyati,1698379444.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Hopper AX3000 Wi-Fi Mesh Fiber Gigabit Router 4x1Gbit/s USB3.0",
-    "link": "https://www.akakce.com/router/en-ucuz-hopper-ax3000-wi-fi-mesh-fiber-gigabit-4x1gbit-s-usb3-0-fiyati,1234606806.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -6600,150 +6168,6 @@
     "category": "router"
   },
   {
-    "name": "TP-Link Archer BE700 5 Port 15000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be700-5-port-15000-mbps-fiyati,1718652318.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Cudy WR6500 6500 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr6500-6500-mbps-fiyati,1681923082.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Xiaomi Mi Router AX1800 1775 Mbps",
-    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-mi-ax1800-1775-mbps-fiyati,1168746709.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik RB3011UIAS-RM 10 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb3011uias-rm-10-port-fiyati,1077002527.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Deco X60 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x60-3000-mbps-tekli-fiyati,1076812231.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Zyxel ARMOR G5 5 Port 6000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-zyxel-armor-g5-5-port-6000-mbps-fiyati,976685047.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Keenetic Speedster KN-3013 4 Port 1200 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-speedster-kn-3013-4-port-1200-mbps-fiyati,939469114.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ROG Rapture GT6 Beyaz 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rog-rapture-gt6-beyaz-2-li-fiyati,905378859.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ZenWiFi AX XT8 B-2-PK 6000 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-ax-xt8-w-2-pk-b-2-pk-6000-mbps-2-li-fiyati,892585744.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-AX55 4 Port 1800 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax55-4-port-1800-mbps-fiyati,805201062.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Tenda AC23 3 Port 2033 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tenda-ac23-1200-mbps-fiyati,804272762.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ExpertWiFi EBG15 5 Port VPN Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-expertwifi-ebg15-5-port-vpn-fiyati,743287585.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Ubiquiti USG-PRO-4 4 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-ubiquiti-usg-pro-4-4-port-fiyati,693334260.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus RT-AX88U 8 Port 6000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax88u-8-port-1148-mbps-fiyati,461704640.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Ruijie Reyee RG-EG210G-E 10 Port Router",
-    "link": "https://www.akakce.com/router/en-ucuz-ruijie-reyee-rg-eg210g-e-10-port-10-100-1000-mbps-yonetilebilir-gigabit-fiyati,440299402.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Linksys EA6900 4 Port 1300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-linksys-ea6900-4-port-1300-mbps-fiyati,4843070.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Netis WF2710 4 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-netis-wf2710-4-port-300-mbps-fiyati,4710244.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Aztech WL889 4 Port 300 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-aztech-wl889-4-port-300-mbps-fiyati,2266645.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
     "price": "",
@@ -6778,6 +6202,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7000,8 +6440,112 @@
     "category": "router"
   },
   {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
+    "name": "Cudy WR6500 6500 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr6500-6500-mbps-fiyati,1681923082.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Xiaomi Mi Router AX1800 1775 Mbps",
+    "link": "https://www.akakce.com/router/en-ucuz-xiaomi-mi-ax1800-1775-mbps-fiyati,1168746709.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Mikrotik RB3011UIAS-RM 10 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb3011uias-rm-10-port-fiyati,1077002527.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco X60 3000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x60-3000-mbps-tekli-fiyati,1076812231.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Zyxel ARMOR G5 5 Port 6000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-zyxel-armor-g5-5-port-6000-mbps-fiyati,976685047.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Keenetic Speedster KN-3013 4 Port 1200 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-keenetic-speedster-kn-3013-4-port-1200-mbps-fiyati,939469114.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ZenWiFi AX XT8 B-2-PK 6000 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-ax-xt8-w-2-pk-b-2-pk-6000-mbps-2-li-fiyati,892585744.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Tenda AC23 3 Port 2033 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tenda-ac23-1200-mbps-fiyati,804272762.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ExpertWiFi EBG15 5 Port VPN Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-expertwifi-ebg15-5-port-vpn-fiyati,743287585.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Ubiquiti USG-PRO-4 4 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-ubiquiti-usg-pro-4-4-port-fiyati,693334260.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus RT-AX88U 8 Port 6000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax88u-8-port-1148-mbps-fiyati,461704640.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Ruijie Reyee RG-EG210G-E 10 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-ruijie-reyee-rg-eg210g-e-10-port-10-100-1000-mbps-yonetilebilir-gigabit-fiyati,440299402.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Linksys EA6900 4 Port 1300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-linksys-ea6900-4-port-1300-mbps-fiyati,4843070.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Aztech WL889 4 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-aztech-wl889-4-port-300-mbps-fiyati,2266645.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7034,14 +6578,6 @@
   {
     "name": "Asus Zenwifi Xt8 Wıfı6-Gaming-Ai Mesh-Aiprotectionpro-Torrent-Bulut-Dlna-Kablosuz Ağ Dağıtım Mesh Sistemi(Beyaz Tekli Paket)",
     "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xt8-wifi6-gaming-ai-mesh-aiprotectionpro-torrent-bulut-dlna-kablosuz-ag-dagitim-mesh-sistemi-beyaz-tekli-paket-fiyati,1704330165.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "ROU Dual Band Gigabit Wi-Fi 6 Router",
-    "link": "https://www.akakce.com/router/en-ucuz-rou-dual-band-gigabit-wi-fi-6-fiyati,1568037274.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7128,78 +6664,6 @@
     "category": "router"
   },
   {
-    "name": "Amazon Eero 6+ Ağ Wi-Fi Router With 1 Month Free Eero Plus",
-    "link": "https://www.akakce.com/router/en-ucuz-amazon-eero-6-ag-wi-fi-with-1-month-free-eero-plus-fiyati,972469119.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "D-Link DIR-822 AC1200 Dual Band Mesh Router",
-    "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-822-ac1200-dual-band-mesh-fiyati,921090275.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Keenetic City KN-1510-01TR 750 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-city-kn-1510-01tr-750-mbps-fiyati,534755938.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Wavecom Wismo M1306b Fastrack Veri Transfer Modem",
-    "link": "https://www.akakce.com/router/en-ucuz-wavecom-wismo-m1306b-fastrack-veri-transfer-modem-fiyati,421362987.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Google Nest Wifi Router 4X4 Ac2200 Mesh Wi Fi Router With 2200",
-    "link": "https://www.akakce.com/router/en-ucuz-google-nest-wifi-4x4-ac2200-mesh-wi-fi-with-2200-fiyati,408659971.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Draytek Vigor 3900 Router",
-    "link": "https://www.akakce.com/router/en-ucuz-draytek-vigor-3900-fiyati,4709709.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ZenWiFi AX Hybrid XP4 1800 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xp4-wifi-6-ax1800-gaming-2-li-paket-fiyati,1993499660.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Tenda 5G06 2 Port 3000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tenda-5g06-2-port-3000-mbps-fiyati,1735449409.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ZenWiFi BT10 18000 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-bt10-18000-mbps-fiyati,1706244227.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
     "price": "",
@@ -7234,6 +6698,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7456,8 +6936,72 @@
     "category": "router"
   },
   {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
+    "name": "Amazon Eero 6+ Ağ Wi-Fi Router With 1 Month Free Eero Plus",
+    "link": "https://www.akakce.com/router/en-ucuz-amazon-eero-6-ag-wi-fi-with-1-month-free-eero-plus-fiyati,972469119.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "D-Link DIR-822 AC1200 Dual Band Mesh Router",
+    "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-822-ac1200-dual-band-mesh-fiyati,921090275.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Keenetic City KN-1510-01TR 750 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-keenetic-city-kn-1510-01tr-750-mbps-fiyati,534755938.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Wavecom Wismo M1306b Fastrack Veri Transfer Modem",
+    "link": "https://www.akakce.com/router/en-ucuz-wavecom-wismo-m1306b-fastrack-veri-transfer-modem-fiyati,421362987.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Google Nest Wifi Router 4X4 Ac2200 Mesh Wi Fi Router With 2200",
+    "link": "https://www.akakce.com/router/en-ucuz-google-nest-wifi-4x4-ac2200-mesh-wi-fi-with-2200-fiyati,408659971.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Draytek Vigor 3900 Router",
+    "link": "https://www.akakce.com/router/en-ucuz-draytek-vigor-3900-fiyati,4709709.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ZenWiFi AX Hybrid XP4 1800 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xp4-wifi-6-ax1800-gaming-2-li-paket-fiyati,1993499660.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Tenda 5G06 2 Port 3000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tenda-5g06-2-port-3000-mbps-fiyati,1735449409.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ZenWiFi BT10 18000 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-bt10-18000-mbps-fiyati,1706244227.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7544,14 +7088,6 @@
     "category": "router"
   },
   {
-    "name": "TP-Link DECO X20-DSL 4 Port 1800 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x20-dsl-4-port-1800-mbps-fiyati,1313155543.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Asus RT-AX88U Pro 4 Port 6000 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ax88u-pro-4-port-6000-mbps-fiyati,1201562568.html",
     "price": "",
@@ -7592,14 +7128,6 @@
     "category": "router"
   },
   {
-    "name": "TP-Link Deco-M3-2P 2 Port 1200 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m3-2p-2-port-1200-mbps-fiyati,1053944504.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Wi-Tek WK-R300 4 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-wi-tek-wk-r300-4-port-300-mbps-fiyati,1027052758.html",
     "price": "",
@@ -7616,32 +7144,8 @@
     "category": "router"
   },
   {
-    "name": "Draytek Vigor 2620L Router",
-    "link": "https://www.akakce.com/router/en-ucuz-draytek-vigor-2620l-xdsl-lte-vpn-fiyati,1000743222.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Asus ZenWiFi XD6S 5400 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xd6s-5400-mbps-fiyati,980875034.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ZenWiFi XD4 Plus Siyah 1800 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xd4-plus-siyah-1800-mbps-2-li-fiyati,979544432.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Zyxel NBG6818 2600 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-zyxel-nbg6818-2600-mbps-fiyati,974370804.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7656,32 +7160,8 @@
     "category": "router"
   },
   {
-    "name": "Asus ZenWiFi AX Mini XD4 3'lü 1800 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-ax-mini-xd4-3-lu-1800-mbps-fiyati,900126128.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "TP-Link Omada ER7406 5 Port Gigabit VPN Router",
-    "link": "https://www.akakce.com/router/en-ucuz-tp-link-omada-er7406-5-port-gigabit-vpn-fiyati,879634648.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
     "name": "Asus RT-AC57U V3 4 Port 1200 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-asus-rt-ac57u-v3-4-port-1200-mbps-fiyati,855242566.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Asus ZenWiFi XD4 Plus 1800 Mbps 2'li Router",
-    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xd4-plus-1800-mbps-2-li-fiyati,850303036.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7698,22 +7178,6 @@
   {
     "name": "TP-Link Archer Ax20 4 Port 1750 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax20-4-port-1750-mbps-fiyati,782267885.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Mikrotik PowerBox Pro RB960PGS-PB 5 Port Dış Mekan Router",
-    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-powerbox-pro-rb960pgs-pb-5-port-dis-mekan-fiyati,722293941.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "router"
-  },
-  {
-    "name": "Keenetic Speedster KN-3012 4 Port 1200 Mbps Router",
-    "link": "https://www.akakce.com/router/en-ucuz-keenetic-speedster-kn-3012-4-port-1200-mbps-fiyati,721261338.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7754,6 +7218,22 @@
   {
     "name": "Mercusys MW302R 2 Port 300 Mbps Router",
     "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -7976,25 +7456,545 @@
     "category": "router"
   },
   {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
+    "name": "Mikrotik PowerBox Pro RB960PGS-PB 5 Port Dış Mekan Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-powerbox-pro-rb960pgs-pb-5-port-dis-mekan-fiyati,722293941.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "router"
   },
   {
-    "name": "TP-Link Archer VR400 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr400-1200-mbps-vdsl2-fiyati,22537048.html",
-    "price": "2.099,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vr400-1200-mbps-vdsl2.jpg",
+    "name": "Keenetic Speedster KN-3012 4 Port 1200 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-keenetic-speedster-kn-3012-4-port-1200-mbps-fiyati,721261338.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Asus ZenWiFi ET8 6600 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-et8-6600-mbps-2-li-fiyati,694462116.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Archer C86 4 Port 1900 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-c86-4-port-1900-mbps-fiyati,509200145.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Ruijie Reyee RG-M18 1800 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-ruijie-reyee-rg-m18-1800-mbps-fiyati,505468285.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco M9 Plus 2 Port 2200 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m9-plus-deco-m9-plus-2p-2-li-2-port-2200-mbps-fiyati,379588111.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Wi-Tek WI-AX1800M 4 Port 1800 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-wi-tek-wi-ax1800m-4-port-1800-mbps-fiyati,369727007.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Ruijie RG-EG310GH-E 10 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-ruijie-rg-eg310gh-e-10-port-10-100-1000-mbps-gigabit-fiyati,315572760.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Tiandy WA-8KM 1 Port 900 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tiandy-wa-8km-1-port-900-mbps-fiyati,170585229.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Tenda AC15 4 Port 1900 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tenda-ac15-4-port-1900-mbps-fiyati,32126218.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "D-Link DIR-300A 4 Port 150 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-300a-4-port-150-mbps-fiyati,6696863.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cnet WRHC1200G 4 Port 1200 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cnet-wrhc1200g-4-port-1200-mbps-fiyati,5546402.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Netis WF2533 4 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-netis-wf2533-4-port-300-mbps-fiyati,4651006.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link TL-WE844N 300 Mbps 4 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-tl-we844n-300-mbps-4-port-fiyati,2035319495.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link ARCHER GX90 AX6600 6600 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-archer-gx90-ax6600-6600-mbps-fiyati,1906793023.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Teltonika RUTX08 3 Port Router",
+    "link": "https://www.akakce.com/router/en-ucuz-teltonika-rutx08-fiyati,1408677110.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Huawei WS5200 1200 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-huawei-ws5200-1200-mbps-fiyati,851232188.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco M5-2P 2 Port 1300 Mbps 2'li Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m5-2p-2-li-2-port-1300-mbps-fiyati,661929774.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link Deco P9 Plus 2200 Mbps 3'lü Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-deco-p9-plus-2200-mbps-3-lu-fiyati,639048330.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Keenetic Extra KN-1710-01TR 1200 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-keenetic-extra-kn-1710-01tr-1200-mbps-fiyati,537167424.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Synology MR2200AC Router",
+    "link": "https://www.akakce.com/router/en-ucuz-synology-mr2200ac-fiyati,504034744.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cnet WRHC1750G 4 Port 1750 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cnet-wrhc1750g-4-port-1750-mbps-fiyati,5546399.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Mikrotik RB912UAG-5HPnD-OUT Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mikrotik-rb912uag-5hpnd-out-fiyati,2336747.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Zyxel NBG7510 4 Port 1800 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-zyxel-nbg7510-ax1800-wifi-6-4-port-gigabit-fiyati,214326929.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "802.11g SIP DECT VoIP Router (1 x WAN, 4 x LAN, 802.11g WLAN, 2 x RJ-11, DECT)",
+    "link": "https://www.akakce.com/router/en-ucuz-802-11g-sip-dect-voip-1-x-wan-4-x-lan-802-11g-wlan-2-x-rj-11-dect-fiyati,659513482.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Edgecore Controller-Based 11AC Dual Band, Wave 2, 4x4 Mu-Mımo Indoor Ap",
+    "link": "https://www.akakce.com/router/en-ucuz-edgecore-controller-based-11ac-dual-band-wave-2-4x4-mu-mimo-indoor-ap-fiyati,1411290729.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "AX3000+G1500 Whole Home Powerline Mesh Wi-Fi 6 System",
+    "link": "https://www.akakce.com/router/en-ucuz-ax3000-g1500-whole-home-powerline-mesh-wi-fi-6-system-fiyati,1278441265.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Extensor Mesh AC1200 Wifi Mesh Solution M1200 2'li Paket",
+    "link": "https://www.akakce.com/router/en-ucuz-extensor-mesh-ac1200-wifi-mesh-solution-m1200-2-li-paket-fiyati,1573720425.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Concord LV-WR50Q 300 Mbps Wi-Fi-N Router",
+    "link": "https://www.akakce.com/router/en-ucuz-concord-lv-wr50q-300-mbps-wi-fi-n-fiyati,966686361.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "MiraLive Mesh Wifi Sistemi AC1200 Dual Band 3'lü Set - Beyaz LV-WMS01",
+    "link": "https://www.akakce.com/router/en-ucuz-miralive-mesh-wifi-sistemi-ac1200-dual-band-3-lu-set-beyaz-lv-wms01-fiyati,1623082279.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Redline Wirelles Ap / Router",
+    "link": "https://www.akakce.com/router/en-ucuz-redline-wirelles-ap-fiyati,1562463330.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "D-Link DIR-632A 8 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-d-link-dir-632a-8-port-300-mbps-fiyati,340142291.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "D-Link N300 DIR-612M 2 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-d-link-n300-dir-612m-2-port-300-mbps-fiyati,1463694959.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "TP-Link TL-WR840N 4 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-tl-wr840n-4-port-300-mbps-fiyati,3190128.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Mercusys MW301R 2 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-mercusys-mw-mw301r-2-port-300-mbps-fiyati,508320880.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Mercusys MW302R 2 Port 300 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-tp-link-mercusys-mw302r-2-port-300-mbps-fiyati,721381865.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "link": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 17",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 17 Pro Max",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-pro-max-fiyati,370526315.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 17 Pro",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-pro-fiyati,370526308.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 13",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-13-fiyati,1101115595.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Samsung S25",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s25-fiyati,2095843206.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Samsung Z Fold 8",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-z-fold-8-fiyati,1147249552.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 14",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-14-fiyati,1411233953.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Samsung S25 Ultra",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s25-ultra-fiyati,651960345.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Samsung S26",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s26-fiyati,657198191.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 14 Pro Max",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-14-pro-max-fiyati,1411234580.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Poco X8 Pro",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-poco-x8-pro-fiyati,1140705980.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 18 Pro",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-18-pro-fiyati,1031895857.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 18 Pro Max",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-18-pro-max-fiyati,1372271372.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone Duo",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-duo-fiyati,1704447546.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "AirPods Pro 3. Nesil",
+    "link": "https://www.akakce.com/bluetooth-kulaklik/en-ucuz-airpods-pro-3-nesil-fiyati,886427596.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Apple Watch 12",
+    "link": "https://www.akakce.com/akilli-saat/en-ucuz-apple-watch-series-12-fiyati,1593319516.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "AirPods 5. Nesil",
+    "link": "https://www.akakce.com/bluetooth-kulaklik/en-ucuz-airpods-5-nesil-fiyati,1686231232.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Samsung S26 Ultra",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s26-ultra-fiyati,905288931.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Apple Watch Ultra 4",
+    "link": "https://www.akakce.com/akilli-saat/en-ucuz-apple-watch-ultra-4-fiyati,1433336436.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Dyson Airwrap",
+    "link": "https://www.akakce.com/sac-sekillendirme-seti/en-ucuz-dyson-airwrap-complete-uzun-multi-styler-sac-sekillendirme-seri-fiyati,9502265.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "New Balance 530",
+    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-530-unisex-fiyati,2038198368.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 15 Pro",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-15-pro-fiyati,1745758200.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 15",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-15-fiyati,1745758198.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Samsung S24",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-samsung-galaxy-s24-fiyati,176112489.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 16",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-fiyati,233850107.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 16 Pro",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-fiyati,760848471.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "iPhone 16 Pro Max",
+    "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "router"
+  },
+  {
+    "name": "Ikos K7 4G Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-ikos-k7-4g-fiyati,1472350834.html",
+    "price": "5.999,00 TL",
+    "image_url": "https://cdn.akakce.com/x/ikos/ikos-k7-4g.jpg",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TCL Linkzone MW42V 150 Mbps 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tcl-linkzone-mw42v-4g-lte-cat4-mobil-wifi-siyah-tcl-tr-garantili-fiyati,2056134879.html",
+    "price": "1.594,80 TL",
+    "image_url": "https://cdn.akakce.com/x/tcl/tcl-linkzone-mw42v-4g-lte-cat4-mobil-wifi-siyah-tcl-tr-garantili.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
     "name": "Keenetic Speedster DSL KN-2113 4 Port 1200 Mbps VDSL2 Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-keenetic-speedster-dsl-kn-2113-4-port-1200-mbps-vdsl2-fiyati,1191939253.html",
-    "price": "2.928,00 TL",
+    "price": "2.948,79 TL",
     "image_url": "https://cdn.akakce.com/x/keenetic/keenetic-speedster-dsl-kn-2113-4-port-1200-mbps-vdsl2.jpg",
     "source": "Akakce",
     "category": "modem"
@@ -8002,134 +8002,110 @@
   {
     "name": "TP-Link TD-W9960 4 Port 300 Mbps VDSL2 Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-tp-link-td-w9960-300-mbps-vdsl2-fiyati,260992902.html",
-    "price": "894,00 TL",
+    "price": "899,00 TL",
     "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-td-w9960-300-mbps-vdsl2.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Zyxel VMG3625-T50B 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-vmg3625-t50b-1200-mbps-vdsl2-fiyati,873225930.html",
-    "price": "2.321,00 TL",
-    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fn11scdn.akamaized.net%2fa1%2f1024%2felektronik%2fadsl%2fzyxel-vmg3625-t50b-kablosuz-cift-bant-ac-n-vdsl2-gigabit-modem__0367541292198843.jpg",
+    "name": "Huawei B535-232 300 Mbps 4G Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-huawei-vo-b535-wttx-superbox-b535-232-4g-router-wttx-fiyati,282636843.html",
+    "price": "3.257,00 TL",
+    "image_url": "https://cdn.akakce.com/x/huawei/huawei-vo-b535-wttx-superbox-b535-232-4g-router-wttx.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Mercusys MB110-4G 300 Mbps 4G LTE Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-mercusys-mb110-4g-300-mbps-4g-lte-fiyati,939469116.html",
-    "price": "2.029,00 TL",
-    "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-mb110-4g-300-mbps-4g-lte.jpg",
+    "name": "TP-Link TL-MR100 2 Port 300 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-tl-mr100-2-port-300-mbps-fiyati,748565612.html",
+    "price": "2.279,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-tl-mr100-2-port-300-mbps.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Xiaomi 5G CPE Pro 5400 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-xiaomi-5g-cpe-pro-5400-mbps-fiyati,747864777.html",
-    "price": "10.499,00 TL",
-    "image_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-5g-cpe-pro-5400-mbps.jpg",
+    "name": "TCL MW45LV 150 Mbps 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tcl-mw45lv-150-mbps-4g-tasinabilir-fiyati,1112461765.html",
+    "price": "1.429,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tcl/tcl-mw45lv-150-mbps-4g-tasinabilir.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
-    "price": "5.005,42 TL",
-    "image_url": "https://cdn.akakce.com/x/zyxel/zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil.jpg",
+    "name": "ZTE ZXHN H168A 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h168a-1200-mbps-vdsl2-fiyati,2065075827.html",
+    "price": "735,08 TL",
+    "image_url": "https://cdn.akakce.com/x/zte/zte-zxhn-h168a-1200-mbps-vdsl2.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Keenetic Runner 4G KN-2211-01 4 Port 300 Mbps Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-keenetic-runner-4g-kn-2211-01-300-mbps-fiyati,305044653.html",
-    "price": "3.783,29 TL",
-    "image_url": "https://cdn.akakce.com/x/keenetic/keenetic-runner-4g-kn-2211-01-300-mbps.jpg",
+    "name": "TP-Link M7350 1 Port 150 Mbps 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m7350-mobil-fiyati,6730901.html",
+    "price": "3.496,00 TL",
+    "image_url": "https://cdn.akakce.com/tp-link/tp-link-m7350-mobil-x.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
-    "price": "613,44 TL",
-    "image_url": "https://cdn.akakce.com/zte/zte-zxhn-h108n-300-mbps-adsl-x.jpg",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Mercusys MW300D 3 Port 300 Mbps ADSL2+ Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-mercusys-mw300d-300-mbps-adsl2-fiyati,584992571.html",
-    "price": "1.211,89 TL",
-    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fwww.gaming.gen.tr%2fwp-content%2fuploads%2f2022%2f04%2fmercusys-mw300d-300mbps-wireless-n-adsl2-modem-router-1.jpg%3fextend_cdn",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link Archer MR600 4 Port 1200 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr600-4-port-1200-mbps-fiyati,548247722.html",
-    "price": "75 TL",
-    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fcdn.dsmcdn.com%2fty250%2fproduct%2fmedia%2fimages%2f20211120%2f8%2f966581%2f61294983%2f1%2f1_org_zoom.jpg",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link Deco X73-DSL 5400 Mbps Mesh Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-deco-x73-dsl-5400-mbps-vdsl2-fiyati,61282680.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-x73-dsl-5400-mbps-vdsl2.jpg",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link M7750 4G LTE Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m7750-4g-lte-tasinabilir-fiyati,1361391318.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-m7750-4g-lte-tasinabilir.jpg",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link VX230V 4 Port 1800 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-vx230v-ax1800-1800-mbps-vdsl-2-fiyati,269345183.html",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-vx230v-ax1800-1800-mbps-vdsl-2.jpg",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Mercusys MB230-4G 2 Port 1200 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-mercusys-mb230-4g-2-port-1200-mbps-fiyati,928250564.html",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-mb230-4g-2-port-1200-mbps.jpg",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Asus RT-AX86U 4 Port 5700 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-asus-rt-ax86u-4-port-5700-mbps-fiyati,800652512.html",
-    "price": "600 TL",
-    "image_url": "https://cdn.akakce.com/x/asus/asus-rt-ax86u-4-port-5700-mbps.jpg",
+    "name": "TP-Link Archer MR400 4 Port 1300 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr400-4-port-1300-mbps-fiyati,257740015.html",
+    "price": "3.685,03 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-mr400-4-port-1300-mbps.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
     "name": "TP-Link Archer VR300 4 Port 1200 Mbps 5GHz VDSL2 Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr300-1200mbps-vdsl2-fiyati,282052642.html",
-    "price": "",
-    "image_url": "",
+    "price": "1.629,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vr300-1200mbps-vdsl2.jpg",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TP-Link Archer VR400 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr400-1200-mbps-vdsl2-fiyati,22537048.html",
+    "price": "2.207,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vr400-1200-mbps-vdsl2.jpg",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Tenda V12 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tenda-v12-ac1200-mbps-dual-band-kablosuz-4-x-gigabit-port-fiber-vdsl-adsl-router-super-vdsl-profil-35b-fiyati,1204873452.html",
+    "price": "1.829,00 TL",
+    "image_url": "https://cdn.akakce.com/tenda/tenda-v12-ac1200-mbps-dual-band-kablosuz-4-x-gigabit-port-fiber-vdsl-adsl-router-super-vdsl-profil-35b-x.jpg",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Tenda V15 4 Port 1500 Mbps VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tenda-v15-4-port-1500-mbps-vdsl2-fiyati,1196974139.html",
+    "price": "2.373,48 TL",
+    "image_url": "https://cdn.akakce.com/x/tenda/tenda-v15-4-port-1500-mbps-vdsl2.jpg",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TP-Link M8550 5G LTE Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m8550-5g-lte-tasinabilir-fiyati,1472473120.html",
+    "price": "20.982,13 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-m8550-5g-lte-tasinabilir.jpg",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TP-Link M7200 300 Mbps 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m7200-4g-mobil-fiyati,275297963.html",
+    "price": "2.063,67 TL",
+    "image_url": "https://cdn.akakce.com/tp-link/tp-link-m7200-4g-mobil-x.jpg",
     "source": "Akakce",
     "category": "modem"
   },
   {
     "name": "Keenetic Hopper DSL KN-3611 4 Port 3000 Mbps Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-keenetic-hopper-dsl-kn-3611-4-port-3000-mbps-fiyati,1191969062.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Ikos K7 Sım Kart Destekli 4g Cihaz",
-    "link": "https://www.akakce.com/modem/en-ucuz-ikos-k7-sim-kart-destekli-4g-cihaz-fiyati,1472350834.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8152,32 +8128,8 @@
     "category": "modem"
   },
   {
-    "name": "Tenda V12 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tenda-v12-ac1200-mbps-dual-band-kablosuz-4-x-gigabit-port-fiber-vdsl-adsl-router-super-vdsl-profil-35b-fiyati,1204873452.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TCL Linkzone MW42V 150 Mbps 4G Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tcl-linkzone-mw42v-4g-lte-cat4-mobil-wifi-siyah-tcl-tr-garantili-fiyati,2056134879.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "Huawei HG658 V2 4 Port 300 Mbps VDSL2 Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-huawei-hg658-v2-4-port-300-mbps-vdsl2-fiyati,16887110.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Tenda V15 4 Port 1500 Mbps VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tenda-v15-4-port-1500-mbps-vdsl2-fiyati,1196974139.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8208,8 +8160,8 @@
     "category": "modem"
   },
   {
-    "name": "Huawei B535-232 300 Mbps 4G Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-huawei-vo-b535-wttx-superbox-b535-232-4g-router-wttx-fiyati,282636843.html",
+    "name": "Zyxel VMG3625-T50B 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-vmg3625-t50b-1200-mbps-vdsl2-fiyati,873225930.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8240,56 +8192,8 @@
     "category": "modem"
   },
   {
-    "name": "TP-Link TL-MR100 2 Port 300 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-tl-mr100-2-port-300-mbps-fiyati,748565612.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TCL MW45LV 150 Mbps 4G Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tcl-mw45lv-150-mbps-4g-tasinabilir-fiyati,1112461765.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "Keenetic Roamer KN-5210 5G Taşınabilir Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-keenetic-roamer-5kn-5210-5g-tasinabilir-fiyati,1596600927.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "ZTE ZXHN H168A 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h168a-1200-mbps-vdsl2-fiyati,2065075827.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link M7350 1 Port 150 Mbps 4G Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m7350-mobil-fiyati,6730901.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link M8550 5G LTE Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m8550-5g-lte-tasinabilir-fiyati,1472473120.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link Archer MR400 4 Port 1300 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr400-4-port-1300-mbps-fiyati,257740015.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8304,16 +8208,16 @@
     "category": "modem"
   },
   {
-    "name": "TP-Link M7200 300 Mbps 4G Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m7200-4g-mobil-fiyati,275297963.html",
+    "name": "TP-Link TD-W9950 4 Port 300 Mbps VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-td-w9950-4-port-300-mbps-vdsl2-fiyati,686988507.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "TP-Link TD-W9950 4 Port 300 Mbps VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-td-w9950-4-port-300-mbps-vdsl2-fiyati,686988507.html",
+    "name": "TP-Link Archer MR600 4 Port 1200 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr600-4-port-1200-mbps-fiyati,548247722.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8368,8 +8272,24 @@
     "category": "modem"
   },
   {
-    "name": "TP-Link Archer VR400 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr400-1200-mbps-vdsl2-fiyati,22537048.html",
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Ikos K7 4G Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-ikos-k7-4g-fiyati,1472350834.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TCL Linkzone MW42V 150 Mbps 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tcl-linkzone-mw42v-4g-lte-cat4-mobil-wifi-siyah-tcl-tr-garantili-fiyati,2056134879.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8392,72 +8312,40 @@
     "category": "modem"
   },
   {
-    "name": "Zyxel VMG3625-T50B 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-vmg3625-t50b-1200-mbps-vdsl2-fiyati,873225930.html",
+    "name": "Huawei B535-232 300 Mbps 4G Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-huawei-vo-b535-wttx-superbox-b535-232-4g-router-wttx-fiyati,282636843.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Mercusys MB110-4G 300 Mbps 4G LTE Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-mercusys-mb110-4g-300-mbps-4g-lte-fiyati,939469116.html",
+    "name": "ZTE ZXHN H168A 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h168a-1200-mbps-vdsl2-fiyati,2065075827.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Xiaomi 5G CPE Pro 5400 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-xiaomi-5g-cpe-pro-5400-mbps-fiyati,747864777.html",
+    "name": "TP-Link Archer MR400 4 Port 1300 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr400-4-port-1300-mbps-fiyati,257740015.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "Keenetic Runner 4G KN-2211-01 4 Port 300 Mbps Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-keenetic-runner-4g-kn-2211-01-300-mbps-fiyati,305044653.html",
+    "name": "TP-Link TL-MR100 2 Port 300 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-tl-mr100-2-port-300-mbps-fiyati,748565612.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
     "category": "modem"
   },
   {
-    "name": "TP-Link Archer MR600 4 Port 1200 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr600-4-port-1200-mbps-fiyati,548247722.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link Deco X73-DSL 5400 Mbps Mesh Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-deco-x73-dsl-5400-mbps-vdsl2-fiyati,61282680.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link M7750 4G LTE Taşınabilir Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m7750-4g-lte-tasinabilir-fiyati,1361391318.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link VX230V 4 Port 1800 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-vx230v-ax1800-1800-mbps-vdsl-2-fiyati,269345183.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Mercusys MB230-4G 2 Port 1200 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-mercusys-mb230-4g-2-port-1200-mbps-fiyati,928250564.html",
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8674,14 +8562,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -8984,6 +8864,22 @@
     "category": "modem"
   },
   {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "iPhone 17",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-17-fiyati,370526300.html",
     "price": "",
@@ -9200,14 +9096,6 @@
     "category": "modem"
   },
   {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "TP-Link Archer VR600 4 Port 1600 Mbps 5GHz VDSL2 Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr600-1600-mbps-vdsl2-fiyati,7407694.html",
     "price": "",
@@ -9234,14 +9122,6 @@
   {
     "name": "TP-Link Archer MR200 LTE 4 Port 750 Mbps Mobil Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr200-4-port-750-mbps-fiyati,6023411.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Huawei TURKCELL SUPERBOX GO E6888 5G",
-    "link": "https://www.akakce.com/modem/en-ucuz-huawei-turkcell-superbox-go-e6888-5g-fiyati,1638680945.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -9392,14 +9272,6 @@
     "category": "modem"
   },
   {
-    "name": "Keenetic KN-2112-01TR 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-keenetic-kn-2112-01tr-1200-mbps-vdsl2-fiyati,456955482.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "Apronx APX-SR406 4G Solar Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-apronx-apx-sr406-4g-solar-6-fiyati,970796462.html",
     "price": "",
@@ -9456,6 +9328,22 @@
     "category": "modem"
   },
   {
+    "name": "TP-Link VX230V 4 Port 1800 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-vx230v-ax1800-1800-mbps-vdsl-2-fiyati,269345183.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Asus DSL-AC51 2 Port 750 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-asus-dsl-ac51-750-mbps-vdsl2-fiyati,107722667.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "ZTE MF612 3G Taşınabilir Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-mf612-mobil-fiyati,253617483.html",
     "price": "",
@@ -9490,6 +9378,22 @@
   {
     "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -9706,30 +9610,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link VX230V 4 Port 1800 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-vx230v-ax1800-1800-mbps-vdsl-2-fiyati,269345183.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Asus DSL-AC51 2 Port 750 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-asus-dsl-ac51-750-mbps-vdsl2-fiyati,107722667.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -9968,6 +9848,22 @@
     "category": "modem"
   },
   {
+    "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "M10PRO 4G Taşınabilir Modem - WiFi 6 Hızı ve SMS Özelliği",
+    "link": "https://www.akakce.com/modem/en-ucuz-m10pro-4g-tasinabilir-wifi-6-hizi-ve-sms-ozelligi-fiyati,1714768482.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "ZTE MF612 3G Taşınabilir Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-mf612-mobil-fiyati,253617483.html",
     "price": "",
@@ -10002,6 +9898,22 @@
   {
     "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -10218,30 +10130,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "M10PRO 4G Taşınabilir Modem - WiFi 6 Hızı ve SMS Özelliği",
-    "link": "https://www.akakce.com/modem/en-ucuz-m10pro-4g-tasinabilir-wifi-6-hizi-ve-sms-ozelligi-fiyati,1714768482.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -10456,6 +10344,30 @@
     "category": "modem"
   },
   {
+    "name": "TP-Link Deco X50-4G 3000 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-deco-x50-4g-ag-ax3000-ev-ofis-tipi-mesh-fiyati,320727967.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Asus DSL-AC55U 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-asus-dsl-ac55u-1200-mbps-vdsl2-fiyati,30452461.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Netis DL4312 4 Port 150 Mbps ADSL2+ Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-netis-dl4312-150-mbps-adsl-fiyati,5237075.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "ZTE MF612 3G Taşınabilir Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-mf612-mobil-fiyati,253617483.html",
     "price": "",
@@ -10490,6 +10402,22 @@
   {
     "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -10712,38 +10640,6 @@
     "category": "modem"
   },
   {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-Link Deco X50-4G 3000 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-deco-x50-4g-ag-ax3000-ev-ofis-tipi-mesh-fiyati,320727967.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Asus DSL-AC55U 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-asus-dsl-ac55u-1200-mbps-vdsl2-fiyati,30452461.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Netis DL4312 4 Port 150 Mbps ADSL2+ Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-netis-dl4312-150-mbps-adsl-fiyati,5237075.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "Kruxon Kr1217 Mf68e 4G Lte Taşınabilir Modem 150Mbps Lcd Ekranlı Sım Kartlı Mobil Wifi Router 2.4G",
     "link": "https://www.akakce.com/modem/en-ucuz-kruxon-kr1217-mf68e-4g-lte-tasinabilir-150mbps-lcd-ekranli-sim-kartli-mobil-wifi-router-2-4g-fiyati,1665722142.html",
     "price": "",
@@ -10768,24 +10664,8 @@
     "category": "modem"
   },
   {
-    "name": "4G LTE Mobile Router",
-    "link": "https://www.akakce.com/modem/en-ucuz-4g-lte-mobile-router-fiyati,1033559302.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "Teltonika RUT906 Lte/4g Wlan Industrial Cellular Router (Cat4)",
     "link": "https://www.akakce.com/modem/en-ucuz-teltonika-rut906-lte-4g-wlan-industrial-cellular-cat4-fiyati,858464260.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Asus DSL-AC56U 1200 Mbps VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-asus-dsl-ac56u-1200-mbps-vdsl2-fiyati,6022506.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -10816,14 +10696,6 @@
     "category": "modem"
   },
   {
-    "name": "Teltonika RUT951 4 Port 4G LTE Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-rut9514-port-fiyati,495441498.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
     "name": "Ztech Zr-3034G 4G Sim Kartlı Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-ztech-zr-3034g-4g-sim-kartli-fiyati,1082971187.html",
     "price": "",
@@ -10834,30 +10706,6 @@
   {
     "name": "Keepro 4g 5g Sim Kartlı Model RJ45 Çıkışlı Sim Kartlı Model 300 Mbps Sim Kartlı Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-keepro-4g-5g-sim-kartli-model-rj45-cikisli-sim-kartli-model-300-mbps-sim-kartli-fiyati,903743396.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Huawei Echo Life DG8045 4 Port 300 Mbps VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-huawei-echo-life-dg8045-4-port-300-mbps-vdsl2-fiyati,556566906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Cnet CVR1200G 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-cnet-cvr1200g-4-port-1200-mbps-5ghz-vdsl2-fiyati,400160799.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Asus DSL-N12E 300 Mbps ADSL Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-asus-dsl-n12e-300-mbps-adsl-fiyati,824672.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -10936,6 +10784,78 @@
     "category": "modem"
   },
   {
+    "name": "4G Lte 5G Wifi 6 Modem Router 300 Mbps 4 Port Beyaz Apxcpe08 Cp109",
+    "link": "https://www.akakce.com/modem/en-ucuz-4g-lte-5g-wifi-6-router-300-mbps-4-port-beyaz-apxcpe08-cp109-fiyati,1595972634.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel P-660R-T1 V3 100 Mbps Adsl2+ 1 Port Modem Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-p-660r-t1-v3-100-mbps-adsl2-1-port-router-fiyati,1563129224.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Runner 4G N300 Wi-Fi Mesh Fiber Router Sim Kart Destekli3G/4G/LTE Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-runner-4g-n300-wi-fi-mesh-fiber-router-sim-kart-destekli3g-4g-lte-fiyati,1346258490.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Neta Mifi Wifi Internet Anteni",
+    "link": "https://www.akakce.com/modem/en-ucuz-neta-mifi-wifi-internet-anteni-fiyati,1283425330.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TP-LINK 300Mbps 4G LTE Mobil Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-300mbps-4g-lte-mobil-router-fiyati,1234930818.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "4g (Lte) Endüstriyel Router - Cat 4 (150/50 Mbps) - 1x Sım Kart Yuvası, 1x Radyo - 2x 10/100TX Ethernet - 802.11B/G/N 2.4ghz Wi-Fi (1x1 Anten) ındustrial Cellular Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-4g-lte-endustriyel-cat-4-150-50-mbps-1x-sim-kart-yuvasi-1x-radyo-2x-10-100tx-ethernet-802-11b-g-n-2-4ghz-wi-fi-1x1-anten-industrial-cellular-fiyati,1100733416.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Kablo çıkışlı sim kartlı modem ethernet çıkışlı sim kartlı modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-kablo-cikisli-sim-kartli-ethernet-cikisli-sim-kartli-fiyati,1016595492.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "TP-LINK TP-LİNK VC12 Vdsl Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-tp-link-vc12-vdsl-fiyati,828008057.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Asus RT-AC750 4 Port 750 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-asus-rt-ac750-4-port-750-mbps-fiyati,389145079.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "ZTE MF612 3G Taşınabilir Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-mf612-mobil-fiyati,253617483.html",
     "price": "",
@@ -10970,6 +10890,22 @@
   {
     "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -11186,86 +11122,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "4G Lte 5G Wifi 6 Modem Router 300 Mbps 4 Port Beyaz Apxcpe08 Cp109",
-    "link": "https://www.akakce.com/modem/en-ucuz-4g-lte-5g-wifi-6-router-300-mbps-4-port-beyaz-apxcpe08-cp109-fiyati,1595972634.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Zyxel P-660R-T1 V3 100 Mbps Adsl2+ 1 Port Modem Router",
-    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-p-660r-t1-v3-100-mbps-adsl2-1-port-router-fiyati,1563129224.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Runner 4G N300 Wi-Fi Mesh Fiber Router Sim Kart Destekli3G/4G/LTE Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-runner-4g-n300-wi-fi-mesh-fiber-router-sim-kart-destekli3g-4g-lte-fiyati,1346258490.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Neta Mifi Wifi Internet Anteni",
-    "link": "https://www.akakce.com/modem/en-ucuz-neta-mifi-wifi-internet-anteni-fiyati,1283425330.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-LINK 300Mbps 4G LTE Mobil Router",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-300mbps-4g-lte-mobil-router-fiyati,1234930818.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "4g (Lte) Endüstriyel Router - Cat 4 (150/50 Mbps) - 1x Sım Kart Yuvası, 1x Radyo - 2x 10/100TX Ethernet - 802.11B/G/N 2.4ghz Wi-Fi (1x1 Anten) ındustrial Cellular Router",
-    "link": "https://www.akakce.com/modem/en-ucuz-4g-lte-endustriyel-cat-4-150-50-mbps-1x-sim-kart-yuvasi-1x-radyo-2x-10-100tx-ethernet-802-11b-g-n-2-4ghz-wi-fi-1x1-anten-industrial-cellular-fiyati,1100733416.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Kablo çıkışlı sim kartlı modem ethernet çıkışlı sim kartlı modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-kablo-cikisli-sim-kartli-ethernet-cikisli-sim-kartli-fiyati,1016595492.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "TP-LINK TP-LİNK VC12 Vdsl Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-tp-link-vc12-vdsl-fiyati,828008057.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Asus RT-AC750 4 Port 750 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-asus-rt-ac750-4-port-750-mbps-fiyati,389145079.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -11368,6 +11224,14 @@
     "category": "modem"
   },
   {
+    "name": "Teltonika Te-tcr100 Lte Cat6 Ev Tipi 4g Wi-fi Cat6 Ev Tipi Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-te-tcr100-lte-cat6-ev-tipi-4g-wi-fi-cat6-ev-tipi-fiyati,1314261769.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "IP-COM LTE CAT6 Ev Tipi Hücresel Router/Ev Kullanıcıları İçin 4G Wi-Fi Router/4G CAT6 LTE-Advanced Ev Tipi",
     "link": "https://www.akakce.com/modem/en-ucuz-ip-com-lte-cat6-ev-tipi-hucresel-ev-kullanicilari-icin-4g-wi-fi-4g-cat6-lte-advanced-ev-tipi-fiyati,1084841962.html",
     "price": "",
@@ -11394,6 +11258,46 @@
   {
     "name": "Şarjlı sim kartlı modem taşınabilir sim kartlı modem 4g lte mobile modem",
     "link": "https://www.akakce.com/modem/en-ucuz-sarjli-sim-kartli-tasinabilir-sim-kartli-4g-lte-mobile-fiyati,803861154.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Ricon S9922M22E-LTE Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-ricon-s9922m22e-lte-fiyati,413276988.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "modemo Tp Link Vdsl2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-o-tp-link-vdsl2-fiyati,125592189.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Teltonika TE-RUTX12 4 Port 300 Mbps Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-te-rutx12-dual-lte-cat6-industrial-cellular-fiyati,910859974.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "D-Link DWR-M920 N300 4 Port 300 Mbps 4G LTE Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-d-link-dwr-m920-n300-4-port-300-mbps-4g-lte-fiyati,902128130.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Tp-lınk M8550 Axe3600 Trıband 5g Lte Mobıl Kablosuz Router Bzs01",
+    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m8550-axe3600-triband-5g-lte-mobil-kablosuz-router-bzs01-fiyati,1813507974.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -11434,6 +11338,22 @@
   {
     "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -11650,94 +11570,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Teltonika RUT240 Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-rut240-fiyati,441803462.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Ricon S9922M22E-LTE Router",
-    "link": "https://www.akakce.com/modem/en-ucuz-ricon-s9922m22e-lte-fiyati,413276988.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "modemo Tp Link Vdsl2 Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-o-tp-link-vdsl2-fiyati,125592189.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Keenetic Hero KN-2310-01EN 1300 Mbps 4G Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-keenetic-hero-4g-kn-2310-01en-ac1300-dualband-gigabit-lte-4g-3g-router-fiyati,1706331449.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Teltonika TE-RUT360 1 Port 300 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-te-rut360-lte-cat6-endustriyel-hucresel-fiyati,1217299913.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Teltonika TE-RUTX12 4 Port 300 Mbps Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-te-rutx12-dual-lte-cat6-industrial-cellular-fiyati,910859974.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "D-Link DWR-M920 N300 4 Port 300 Mbps 4G LTE Mobil Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-d-link-dwr-m920-n300-4-port-300-mbps-4g-lte-fiyati,902128130.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Zyxel P-660HN-T1V2 300 Mbps ADSL2+ Modem",
-    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-p-660hn-t1v2-300-mbps-adsl2-fiyati,3723008.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Tp-lınk M8550 Axe3600 Trıband 5g Lte Mobıl Kablosuz Router Bzs01",
-    "link": "https://www.akakce.com/modem/en-ucuz-tp-link-m8550-axe3600-triband-5g-lte-mobil-kablosuz-router-bzs01-fiyati,1813507974.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "Shakkkmarket Tp-link M7000 4g Lte Mobil Router Sim Kartlı",
-    "link": "https://www.akakce.com/modem/en-ucuz-shakkkmarket-tp-link-m7000-4g-lte-mobil-router-sim-kartli-fiyati,1836155118.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -11776,6 +11608,126 @@
     "category": "modem"
   },
   {
+    "name": "Wificam Sim Kart Ile Çalışan 4 Antenli Router Wifi Modem 3g/4g Desteği Güçlü Çekim Gücü ve Geniş Wifi Menzili",
+    "link": "https://www.akakce.com/modem/en-ucuz-wificam-sim-kart-ile-calisan-4-antenli-wifi-modem-3g-4g-destegi-guclu-cekim-gucu-ve-genis-wifi-menzili-fiyati,1098618289.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Ricon S9930-LTE 1 Port Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-ricon-s9930-lte-hypernet-4-5g-fiyati,1055097815.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Leonpro Kablo çıkışlı sim kartlı modem ethernet çıkışlı sim kartlı modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-leonpro-kablo-cikisli-sim-kartli-ethernet-cikisli-sim-kartli-fiyati,986998249.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "RICON S9922mc2-lte Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-ricon-s9922mc2-lte-fiyati,749908951.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Yeni Nesil Lte Cat6 Endüstriyel RouterNext Generation Lte Cat6 Industrial Cellular Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-yeni-nesil-lte-cat6-endustriyel-next-generation-lte-cat6-industrial-cellular-fiyati,721413312.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Teltonika TE-RUT955T033B0 Mobil Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-te-rut955t033b0-fiyati,624170923.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Draytek Vigor 2762 VAC 300Mbps VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-draytek-vigor-2762-vac-300mbps-vdsl2-fiyati,291723178.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel P-660HNU-F1+WAP3205 300 Mbps ADSL2+ Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-p-660hnu-f1-wap3205-300-mbps-adsl2-fiyati,4741915.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "D-Link DSL-224 4 Port 300 Mbps VDSL2 Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-d-link-dsl-224-n300-vdsl2-2400-mhz-fiyati,1066961590.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Teltonika TRB145 - 4g/lte RS485 Gateway",
+    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-trb145-4g-lte-rs485-gateway-fiyati,762748935.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "WIFICAM PLUS Sim Kartlı Dış Mekan Wifi Modem Router 12V1A Adaptör/Bay Her Telden",
+    "link": "https://www.akakce.com/modem/en-ucuz-wificam-plus-sim-kartli-dis-mekan-wifi-router-12v1a-adaptor-bay-her-telden-fiyati,1337829675.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "WİFİCAM Sim Kart İle Çalışan 4 Antenli Router Wifi Modem 3G/4G Desteği",
+    "link": "https://www.akakce.com/modem/en-ucuz-wificam-sim-kart-ile-calisan-4-antenli-router-wifi-3g-4g-destegi-fiyati,927628706.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Airties AIR 2411 Kablosuz Wireless Usb Modem Kullanılmış",
+    "link": "https://www.akakce.com/modem/en-ucuz-airties-air-2411-kablosuz-wireless-usb-kullanilmis-fiyati,1041847556.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Acer M4 FF.G2ZTA.002 5G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-acer-m4-ff-g2zta-002-5g-tasinabilir-fiyati,1520071234.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Teltonika TRB140 4g/lte Wlan Router",
+    "link": "https://www.akakce.com/modem/en-ucuz-teltonika-trb140-4g-lte-wlan-fiyati,758477625.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
     "name": "ZTE MF612 3G Taşınabilir Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-mf612-mobil-fiyati,253617483.html",
     "price": "",
@@ -11810,6 +11762,22 @@
   {
     "name": "ZTE ZXHN H108N 4 Port 300 Mbps ADSL2+ Modem",
     "link": "https://www.akakce.com/modem/en-ucuz-zte-zxhn-h108n-300-mbps-adsl-fiyati,4667169.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "link": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "price": "",
+    "image_url": "",
+    "source": "Akakce",
+    "category": "modem"
+  },
+  {
+    "name": "GTA 6",
+    "link": "https://www.akakce.com/ps5-oyunlari/en-ucuz-grand-theft-auto-6-ps5-oyunu-fiyati,953349264.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",
@@ -12026,14 +11994,6 @@
   {
     "name": "iPhone 16 Pro Max",
     "link": "https://www.akakce.com/cep-telefonu/en-ucuz-iphone-16-pro-max-fiyati,491759906.html",
-    "price": "",
-    "image_url": "",
-    "source": "Akakce",
-    "category": "modem"
-  },
-  {
-    "name": "New Balance 9060",
-    "link": "https://www.akakce.com/spor-ayakkabi/en-ucuz-new-balance-9060-unisex-fiyati,353454243.html",
     "price": "",
     "image_url": "",
     "source": "Akakce",

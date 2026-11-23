@@ -1,264 +1,5 @@
 [
   {
-    "market_title": "Mikrotik hEX Refresh E50UG 5 Port Router",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/mikrotik/mikrotik-hex-refresh-e50ug-5-port.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=MikroTik+RB760iGS+%28hEX+S%29",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-mikrotik-hex-refresh-e50ug-5-port-fiyati,932443290.html",
-    "brand": "MikroTik",
-    "model": "RB760iGS (hEX S)",
-    "version": null,
-    "supported_rel": "25.12.3",
-    "cpu": "MediaTek MT7621A",
-    "ram_mb": "256",
-    "flash_mb": "16, microSD",
-    "target": "ramips/mt7621",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "-"
-    ],
-    "device_page": "https://openwrt.org/toh:mikrotik:rb760igs",
-    "category": "router",
-    "wlan24ghz": "-",
-    "wlan50ghz": "-",
-    "wlan60ghz": null,
-    "usbports": [
-      "1x 2.0"
-    ],
-    "bootloader": "RouterBOOT",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/ramips/mt7621/openwrt-25.12.3-ramips-mt7621-mikrotik_routerboard-760igs-initramfs-kernel.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/ramips/mt7621/openwrt-25.12.3-ramips-mt7621-mikrotik_routerboard-760igs-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "Mikrotik TFTP",
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "Router",
-    "switch": "MediaTek MT7621A"
-  },
-  {
-    "market_title": "TP-Link Archer MR600 4 Port 1200 Mbps Mobil Modem",
-    "price": "75 TL",
-    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fcdn.dsmcdn.com%2fty250%2fproduct%2fmedia%2fimages%2f20211120%2f8%2f966581%2f61294983%2f1%2f1_org_zoom.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+MR600",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr600-4-port-1200-mbps-fiyati,548247722.html",
-    "brand": "TP-Link",
-    "model": "Archer MR600",
-    "version": [
-      "v2 (EU)"
-    ],
-    "supported_rel": "25.12.2",
-    "cpu": "MediaTek MT7621DAT",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ramips/mt7621",
-    "ethernet_1g": "4",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7603EN",
-      "MediaTek MT7613BEN"
-    ],
-    "device_page": null,
-    "category": "modem",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt7621/openwrt-25.12.2-ramips-mt7621-tplink_mr600-v2-eu-initramfs-kernel.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt7621/openwrt-25.12.2-ramips-mt7621-tplink_mr600-v2-eu-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7530 in MT7621DAT"
-  },
-  {
-    "market_title": "Mercusys MB230-4G 2 Port 1200 Mbps Mobil Modem",
-    "price": "75 TL",
-    "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-mb230-4g-2-port-1200-mbps.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=MERCUSYS+MB130-4G",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-mercusys-mb230-4g-2-port-1200-mbps-fiyati,928250564.html",
-    "brand": "MERCUSYS",
-    "model": "MB130-4G",
-    "version": [
-      "V1"
-    ],
-    "supported_rel": "25.12.2",
-    "cpu": "MediaTek MT7628AN",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ramips/mt76x8",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7628AN",
-      "MediaTek MT7663"
-    ],
-    "device_page": null,
-    "category": "modem",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-tftp-recovery.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "Modem",
-    "switch": "MediaTek MT7628AN"
-  },
-  {
-    "market_title": "Mikrotik RB5009UG+S+IN 8 Port Router",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/mikrotik/mikrotik-rb5009ug-s-in-8-port.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=MikroTik+RB5009UG%2BS%2BIN",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-mikrotik-rb5009ug-s-in-8-port-fiyati,619951349.html",
-    "brand": "MikroTik",
-    "model": "RB5009UG+S+IN",
-    "version": null,
-    "supported_rel": "25.12.4",
-    "cpu": "Marvell Armada 7040 88F7040",
-    "ram_mb": "1024",
-    "flash_mb": "16, 1024NAND",
-    "target": "mvebu/cortexa72",
-    "ethernet_1g": "7",
-    "ethernet_2_5g": "1",
-    "wlan_hardware": [
-      "-"
-    ],
-    "device_page": "https://openwrt.org/toh:mikrotik:rb5009ug_s_in",
-    "category": "router",
-    "wlan24ghz": "-",
-    "wlan50ghz": "-",
-    "wlan60ghz": null,
-    "usbports": [
-      "1x 3.0"
-    ],
-    "bootloader": "RouterBOOT",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/mvebu/cortexa72/openwrt-25.12.4-mvebu-cortexa72-mikrotik_rb5009-initramfs-uImage.itb"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/mvebu/cortexa72/openwrt-25.12.4-mvebu-cortexa72-mikrotik_rb5009-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "Mikrotik TFTP"
-    ],
-    "comments": null,
-    "packagearchitecture": "aarch64_cortex-a72",
-    "devicetype": "Router",
-    "switch": "Marvell 88E6393X"
-  },
-  {
-    "market_title": "TP-Link Deco X55 3000 Mbps 3'lü Router",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-x55-3000-mbps-3-lu.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+AX55",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x55-3000-mbps-3-lu-fiyati,1566689100.html",
-    "brand": "TP-Link",
-    "model": "AX55",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "snapshot",
-    "cpu": "IPQ5018",
-    "ram_mb": "512",
-    "flash_mb": "128",
-    "target": "qualcommax/ipq50xx",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "IPQ5018 + QCN6122"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer_ax55_v1",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "1x 3.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": null,
-    "upgrade_url": null,
-    "install_methods": [
-      "Serial",
-      "see devicepage"
-    ],
-    "comments": null,
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "Realtek RTL8367S (some units: RTL8367S-VB, not supported)"
-  },
-  {
-    "market_title": "TP-Link VX230V 4 Port 1800 Mbps 5GHz VDSL2 Modem",
-    "price": "200 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-vx230v-ax1800-1800-mbps-vdsl-2.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X80-5G",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-vx230v-ax1800-1800-mbps-vdsl-2-fiyati,269345183.html",
-    "brand": "TP-Link",
-    "model": "Deco X80-5G",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.3",
-    "cpu": "Qualcomm IPQ8074A",
-    "ram_mb": "512",
-    "flash_mb": "128NAND",
-    "target": "qualcommax/ipq807x",
-    "ethernet_1g": "1",
-    "ethernet_2_5g": "1",
-    "wlan_hardware": [
-      "Qualcomm QCN5024",
-      "Qualcomm QCN5054"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:deco_x80-5g_v1",
-    "category": "modem",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": null,
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-factory.ubi"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "From TP-Link websites: It appears that US version is in black color, whereas EU & other region version is in white color.  Both are in version v1.  It is not clear if there is any hardware difference among them - eg. 5G mmwave -vs- 5G NR.   OEM firmware from a different region may NOT be applicable to your region device.   Please take precaution on backup OEM firmware for your device, or search for OEM firmware in the -CORRECT REGION- on TP-Link website..",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "-"
-  },
-  {
     "market_title": "TP-Link Omada ER605 TL-R605 Router",
     "price": "605 TL",
     "image_url": "",
@@ -313,7 +54,7 @@
   },
   {
     "market_title": "Xiaomi Mi 4A Router",
-    "price": "1.168,75 TL",
+    "price": "1.239,00 TL",
     "image_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-mi-4a.jpg",
     "epey_url": "https://www.epey.com/arama/?q=Xiaomi+Mi+Router+4A+%28R4AC%29",
     "akakce_search_url": "https://www.akakce.com/router/en-ucuz-xiaomi-mi-4a-fiyati,518094702.html",
@@ -357,98 +98,55 @@
     "switch": "MediaTek MT7628DAN"
   },
   {
-    "market_title": "Cudy M1200 2 Port 1167 Mbps Router",
-    "price": "1.624,00 TL",
-    "image_url": "https://cdn.akakce.com/x/cudy/cudy-m1200-2-port-1167-mbps.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=Cudy+M1200",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-cudy-m1200-2-port-1167-mbps-fiyati,258057915.html",
-    "brand": "Cudy",
-    "model": "M1200",
+    "market_title": "TP-Link Archer VR300 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "price": "1.629,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vr300-1200mbps-vdsl2.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr300-1200mbps-vdsl2-fiyati,282052642.html",
+    "brand": "TP-Link",
+    "model": "Archer C5 AC1200",
     "version": [
       "v1"
     ],
-    "supported_rel": "25.12.2",
-    "cpu": "MediaTek MT7628AN",
+    "supported_rel": "25.12.4",
+    "cpu": "Qualcomm Atheros QCA9558",
     "ram_mb": "128",
     "flash_mb": "16",
-    "target": "ramips/mt76x8",
-    "ethernet_1g": "-",
+    "target": "ath79/generic",
+    "ethernet_1g": "5",
     "ethernet_2_5g": "-",
     "wlan_hardware": [
-      "MediaTek MT7628AN",
-      "MediaTek MT7613BEN"
+      "Qualcomm Atheros QCA9558",
+      "Qualcomm Atheros QCA9880-BR4A"
     ],
-    "device_page": null,
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-initramfs-kernel.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "-"
-  },
-  {
-    "market_title": "Mercusys MB110-4G 300 Mbps 4G LTE Mobil Modem",
-    "price": "2.029,00 TL",
-    "image_url": "https://cdn.akakce.com/x/mercusys/mercusys-mb110-4g-300-mbps-4g-lte.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=MERCUSYS+MB130-4G",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-mercusys-mb110-4g-300-mbps-4g-lte-fiyati,939469116.html",
-    "brand": "MERCUSYS",
-    "model": "MB130-4G",
-    "version": [
-      "V1"
-    ],
-    "supported_rel": "25.12.2",
-    "cpu": "MediaTek MT7628AN",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ramips/mt76x8",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7628AN",
-      "MediaTek MT7663"
-    ],
-    "device_page": null,
+    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
     "category": "modem",
     "wlan24ghz": "b/g/n",
     "wlan50ghz": "a/n/ac",
-    "wlan60ghz": "-",
+    "wlan60ghz": null,
     "usbports": [
-      "-"
+      "2x 2.0"
     ],
     "bootloader": "U-Boot",
     "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-tftp-recovery.bin"
+      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
     ],
     "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-sysupgrade.bin"
+      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
     ],
     "install_methods": [
-      "see git-commit"
+      "GUI OEM",
+      "U-Boot TFTP recovery",
+      "see devicepage"
     ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "Modem",
-    "switch": "MediaTek MT7628AN"
+    "comments": "Hardware identical to Archer C7 v2",
+    "packagearchitecture": "mips_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "Atheros AR8327N"
   },
   {
     "market_title": "TP-Link Archer VR400 4 Port 1200 Mbps 5GHz VDSL2 Modem",
-    "price": "2.099,00 TL",
+    "price": "2.207,00 TL",
     "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-vr400-1200-mbps-vdsl2.jpg",
     "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
     "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr400-1200-mbps-vdsl2-fiyati,22537048.html",
@@ -494,235 +192,9 @@
     "switch": "Atheros AR8327N"
   },
   {
-    "market_title": "TP-Link Archer AX23 4 Port 1800 Mbps Router",
-    "price": "2.119,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax23-port-1800-mbps.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+AX23",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax23-port-1800-mbps-fiyati,2017808884.html",
-    "brand": "TP-Link",
-    "model": "Archer AX23",
-    "version": [
-      "v1.0",
-      "v1.20"
-    ],
-    "supported_rel": "25.12.5",
-    "cpu": "MediaTek MT7621DAT",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ramips/mt7621",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7905",
-      "MediaTek MT7975"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer_ax23_v1",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.5/targets/ramips/mt7621/openwrt-25.12.5-ramips-mt7621-tplink_archer-ax23-v1-squashfs-factory.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.5/targets/ramips/mt7621/openwrt-25.12.5-ramips-mt7621-tplink_archer-ax23-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "GUI OEM",
-      "U-Boot web recovery"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7621DAT"
-  },
-  {
-    "market_title": "Cudy M1200 2 Port 1167 Mbps 2'li Router",
-    "price": "2.909,00 TL",
-    "image_url": "https://cdn.akakce.com/x/cudy/cudy-m1200-2-port-1167-mbps-2-li.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=Cudy+M1200",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-cudy-m1200-2-port-1167-mbps-2-li-fiyati,757925858.html",
-    "brand": "Cudy",
-    "model": "M1200",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.2",
-    "cpu": "MediaTek MT7628AN",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ramips/mt76x8",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7628AN",
-      "MediaTek MT7613BEN"
-    ],
-    "device_page": null,
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-initramfs-kernel.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "-"
-  },
-  {
-    "market_title": "TP-Link Archer AX55 AX3000 4 Port 3000 Mbps Router",
-    "price": "3.199,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax55-ax3000-4-port-3000-mpbs.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+AX55",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax55-ax3000-4-port-3000-mpbs-fiyati,1993732232.html",
-    "brand": "TP-Link",
-    "model": "AX55",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "snapshot",
-    "cpu": "IPQ5018",
-    "ram_mb": "512",
-    "flash_mb": "128",
-    "target": "qualcommax/ipq50xx",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "IPQ5018 + QCN6122"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer_ax55_v1",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "1x 3.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": null,
-    "upgrade_url": null,
-    "install_methods": [
-      "Serial",
-      "see devicepage"
-    ],
-    "comments": null,
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "Realtek RTL8367S (some units: RTL8367S-VB, not supported)"
-  },
-  {
-    "market_title": "TP-Link Deco E4 1200 Mbps 3'lü Router",
-    "price": "4.399,00 TL",
-    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-e4-1200-mbps-3-lu.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-3-lu-fiyati,516665079.html",
-    "brand": "TP-Link",
-    "model": "Archer C5 AC1200",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.4",
-    "cpu": "Qualcomm Atheros QCA9558",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ath79/generic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "Qualcomm Atheros QCA9558",
-      "Qualcomm Atheros QCA9880-BR4A"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": null,
-    "usbports": [
-      "2x 2.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "GUI OEM",
-      "U-Boot TFTP recovery",
-      "see devicepage"
-    ],
-    "comments": "Hardware identical to Archer C7 v2",
-    "packagearchitecture": "mips_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "Atheros AR8327N"
-  },
-  {
-    "market_title": "Xiaomi AX3000T 4 Port 3000 Mbps Router",
-    "price": "5.549,00 TL",
-    "image_url": "https://cdn.akakce.com/x/xiaomi/xiaomi-ax3000t-4-port-3000-mbps.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=Xiaomi+AX3000T",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-xiaomi-ax3000t-4-port-3000-mbps-fiyati,710182094.html",
-    "brand": "Xiaomi",
-    "model": "AX3000T",
-    "version": [
-      "RD23",
-      "RD03"
-    ],
-    "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981BA",
-    "ram_mb": "256",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "4",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7981BA",
-      "MediaTek MT7976CN"
-    ],
-    "device_page": "https://openwrt.org/toh:xiaomi:ax3000t",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-xiaomi_mi-router-ax3000t-initramfs-factory.ubi"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-xiaomi_mi-router-ax3000t-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "model RD03v2 is using CPU Qualcomm IPQ5018, and is not supported by OpenWRT !!",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
-  },
-  {
     "market_title": "TP-Link Archer BE220 4 Port 3600 Mbps Router",
-    "price": "",
-    "image_url": "",
+    "price": "2.275,67 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-be220-4-port-3600-mbps.jpg",
     "epey_url": "https://www.epey.com/arama/?q=TP-Link+TL-WDR3600",
     "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be220-4-port-3600-mbps-fiyati,1027807252.html",
     "brand": "TP-Link",
@@ -772,8 +244,8 @@
   },
   {
     "market_title": "TP-Link Archer BE230 5 Port 3600 Mbps Router",
-    "price": "",
-    "image_url": "",
+    "price": "2.813,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-be230-5-port-3600-mbps.jpg",
     "epey_url": "https://www.epey.com/arama/?q=TP-Link+TL-WDR3600",
     "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-be230-5-port-3600-mbps-fiyati,739796220.html",
     "brand": "TP-Link",
@@ -822,96 +294,54 @@
     "switch": "Atheros AR8327N"
   },
   {
-    "market_title": "TP-Link Deco X50 3000 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X50-POE",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-1-li-fiyati,302614237.html",
-    "brand": "TP-Link",
-    "model": "Deco X50-POE",
+    "market_title": "Cudy M1200 2 Port 1167 Mbps 2'li Router",
+    "price": "2.919,00 TL",
+    "image_url": "https://cdn.akakce.com/x/cudy/cudy-m1200-2-port-1167-mbps-2-li.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=Cudy+M1200",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-cudy-m1200-2-port-1167-mbps-2-li-fiyati,757925858.html",
+    "brand": "Cudy",
+    "model": "M1200",
     "version": [
-      "v2"
+      "v1"
     ],
-    "supported_rel": "external image",
-    "cpu": "MediaTek MT7981BA",
-    "ram_mb": "512",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
+    "supported_rel": "25.12.2",
+    "cpu": "MediaTek MT7628AN",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ramips/mt76x8",
     "ethernet_1g": "-",
-    "ethernet_2_5g": "2",
+    "ethernet_2_5g": "-",
     "wlan_hardware": [
-      "MediaTek MT7976 (DBDC)"
+      "MediaTek MT7628AN",
+      "MediaTek MT7613BEN"
     ],
-    "device_page": "https://openwrt.org/inbox:toh:tp-link:deco_x50-poe_2.0",
+    "device_page": null,
     "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
     "wlan60ghz": "-",
     "usbports": [
       "-"
     ],
     "bootloader": "U-Boot",
-    "install_url": null,
-    "upgrade_url": null,
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-squashfs-sysupgrade.bin"
+    ],
     "install_methods": [
-      "U-Boot TFTP recovery"
+      "see git-commit"
     ],
     "comments": null,
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "Router",
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
     "switch": "-"
   },
   {
-    "market_title": "TP-Link Deco M4 1200 Mbps 2'li Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m4-2-li-1200-mbps-fiyati,475233050.html",
-    "brand": "TP-Link",
-    "model": "Archer C5 AC1200",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.4",
-    "cpu": "Qualcomm Atheros QCA9558",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ath79/generic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "Qualcomm Atheros QCA9558",
-      "Qualcomm Atheros QCA9880-BR4A"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": null,
-    "usbports": [
-      "2x 2.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "GUI OEM",
-      "U-Boot TFTP recovery",
-      "see devicepage"
-    ],
-    "comments": "Hardware identical to Archer C7 v2",
-    "packagearchitecture": "mips_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "Atheros AR8327N"
-  },
-  {
     "market_title": "TP-Link Deco E4 1200 Mbps 2'li Router",
-    "price": "",
-    "image_url": "",
+    "price": "2.999,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-e4-1200-mbps-2-li.jpg",
     "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
     "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-2-li-fiyati,516665080.html",
     "brand": "TP-Link",
@@ -956,9 +386,144 @@
     "switch": "Atheros AR8327N"
   },
   {
+    "market_title": "TP-Link Deco E4 1200 Mbps 3'lü Router",
+    "price": "3.880,00 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-e4-1200-mbps-3-lu.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-e4-1200-mbps-3-lu-fiyati,516665079.html",
+    "brand": "TP-Link",
+    "model": "Archer C5 AC1200",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "25.12.4",
+    "cpu": "Qualcomm Atheros QCA9558",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ath79/generic",
+    "ethernet_1g": "5",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Qualcomm Atheros QCA9558",
+      "Qualcomm Atheros QCA9880-BR4A"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
+    "category": "router",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": null,
+    "usbports": [
+      "2x 2.0"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "GUI OEM",
+      "U-Boot TFTP recovery",
+      "see devicepage"
+    ],
+    "comments": "Hardware identical to Archer C7 v2",
+    "packagearchitecture": "mips_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "Atheros AR8327N"
+  },
+  {
+    "market_title": "TP-Link Archer AX55 AX3000 4 Port 3000 Mbps Router",
+    "price": "3.882,75 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-archer-ax55-ax3000-4-port-3000-mpbs.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+AX55",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax55-ax3000-4-port-3000-mpbs-fiyati,1993732232.html",
+    "brand": "TP-Link",
+    "model": "AX55",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "snapshot",
+    "cpu": "IPQ5018",
+    "ram_mb": "512",
+    "flash_mb": "128",
+    "target": "qualcommax/ipq50xx",
+    "ethernet_1g": "5",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "IPQ5018 + QCN6122"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:archer_ax55_v1",
+    "category": "router",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "1x 3.0"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": null,
+    "upgrade_url": null,
+    "install_methods": [
+      "Serial",
+      "see devicepage"
+    ],
+    "comments": null,
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "Realtek RTL8367S (some units: RTL8367S-VB, not supported)"
+  },
+  {
+    "market_title": "TP-Link Deco M4 1200 Mbps 2'li Router",
+    "price": "4.299,00 TL",
+    "image_url": "https://iis-akakce.akamaized.net/p.x?%2f%2fn11scdn.akamaized.net%2fa1%2f1024%2felektronik%2faccess-point-router%2ftp-link-deco-m4-1200-mbps-5-ghz-wi-fi-mesh-sistemi-2li__1466749871358452.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m4-2-li-1200-mbps-fiyati,475233050.html",
+    "brand": "TP-Link",
+    "model": "Archer C5 AC1200",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "25.12.4",
+    "cpu": "Qualcomm Atheros QCA9558",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ath79/generic",
+    "ethernet_1g": "5",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Qualcomm Atheros QCA9558",
+      "Qualcomm Atheros QCA9880-BR4A"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
+    "category": "router",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": null,
+    "usbports": [
+      "2x 2.0"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "GUI OEM",
+      "U-Boot TFTP recovery",
+      "see devicepage"
+    ],
+    "comments": "Hardware identical to Archer C7 v2",
+    "packagearchitecture": "mips_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "Atheros AR8327N"
+  },
+  {
     "market_title": "TP-Link Deco BE25 3600 Mbps 2'li Router",
-    "price": "",
-    "image_url": "",
+    "price": "10.383,91 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-be25-3600-mbps-2-li.jpg",
     "epey_url": "https://www.epey.com/arama/?q=TP-Link+TL-WDR3600",
     "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-be25-3600-mbps-2-li-fiyati,860401149.html",
     "brand": "TP-Link",
@@ -1007,6 +572,129 @@
     "switch": "Atheros AR8327N"
   },
   {
+    "market_title": "TP-Link Deco X50 3000 Mbps 3'lü Router",
+    "price": "11.723,80 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-deco-x50-3000-mbps-3-lu.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X50-POE",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-3-lu-fiyati,30347628.html",
+    "brand": "TP-Link",
+    "model": "Deco X50-POE",
+    "version": [
+      "v2"
+    ],
+    "supported_rel": "external image",
+    "cpu": "MediaTek MT7981BA",
+    "ram_mb": "512",
+    "flash_mb": "128NAND",
+    "target": "mediatek/filogic",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "2",
+    "wlan_hardware": [
+      "MediaTek MT7976 (DBDC)"
+    ],
+    "device_page": "https://openwrt.org/inbox:toh:tp-link:deco_x50-poe_2.0",
+    "category": "router",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": null,
+    "upgrade_url": null,
+    "install_methods": [
+      "U-Boot TFTP recovery"
+    ],
+    "comments": null,
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "Router",
+    "switch": "-"
+  },
+  {
+    "market_title": "TP-Link M8550 5G LTE Taşınabilir Modem",
+    "price": "20.982,13 TL",
+    "image_url": "https://cdn.akakce.com/x/tp-link/tp-link-m8550-5g-lte-tasinabilir.jpg",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X80-5G",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-m8550-5g-lte-tasinabilir-fiyati,1472473120.html",
+    "brand": "TP-Link",
+    "model": "Deco X80-5G",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "25.12.3",
+    "cpu": "Qualcomm IPQ8074A",
+    "ram_mb": "512",
+    "flash_mb": "128NAND",
+    "target": "qualcommax/ipq807x",
+    "ethernet_1g": "1",
+    "ethernet_2_5g": "1",
+    "wlan_hardware": [
+      "Qualcomm QCN5024",
+      "Qualcomm QCN5054"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:deco_x80-5g_v1",
+    "category": "modem",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": null,
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-factory.ubi"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": "From TP-Link websites: It appears that US version is in black color, whereas EU & other region version is in white color.  Both are in version v1.  It is not clear if there is any hardware difference among them - eg. 5G mmwave -vs- 5G NR.   OEM firmware from a different region may NOT be applicable to your region device.   Please take precaution on backup OEM firmware for your device, or search for OEM firmware in the -CORRECT REGION- on TP-Link website..",
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "-"
+  },
+  {
+    "market_title": "TP-Link Deco X50 3000 Mbps Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X50-POE",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-1-li-fiyati,302614237.html",
+    "brand": "TP-Link",
+    "model": "Deco X50-POE",
+    "version": [
+      "v2"
+    ],
+    "supported_rel": "external image",
+    "cpu": "MediaTek MT7981BA",
+    "ram_mb": "512",
+    "flash_mb": "128NAND",
+    "target": "mediatek/filogic",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "2",
+    "wlan_hardware": [
+      "MediaTek MT7976 (DBDC)"
+    ],
+    "device_page": "https://openwrt.org/inbox:toh:tp-link:deco_x50-poe_2.0",
+    "category": "router",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": null,
+    "upgrade_url": null,
+    "install_methods": [
+      "U-Boot TFTP recovery"
+    ],
+    "comments": null,
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "Router",
+    "switch": "-"
+  },
+  {
     "market_title": "TP-Link Deco X50 3000 Mbps 2'li Router",
     "price": "",
     "image_url": "",
@@ -1047,27 +735,29 @@
     "switch": "-"
   },
   {
-    "market_title": "TP-Link Deco X50 3000 Mbps 3'lü Router",
+    "market_title": "TP-Link Archer AX23 4 Port 1800 Mbps Router",
     "price": "",
     "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X50-POE",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x50-3000-mbps-3-lu-fiyati,30347628.html",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+AX23",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-ax23-port-1800-mbps-fiyati,2017808884.html",
     "brand": "TP-Link",
-    "model": "Deco X50-POE",
+    "model": "Archer AX23",
     "version": [
-      "v2"
+      "v1.0",
+      "v1.20"
     ],
-    "supported_rel": "external image",
-    "cpu": "MediaTek MT7981BA",
-    "ram_mb": "512",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "2",
+    "supported_rel": "25.12.5",
+    "cpu": "MediaTek MT7621DAT",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ramips/mt7621",
+    "ethernet_1g": "5",
+    "ethernet_2_5g": "-",
     "wlan_hardware": [
-      "MediaTek MT7976 (DBDC)"
+      "MediaTek MT7905",
+      "MediaTek MT7975"
     ],
-    "device_page": "https://openwrt.org/inbox:toh:tp-link:deco_x50-poe_2.0",
+    "device_page": "https://openwrt.org/toh:tp-link:archer_ax23_v1",
     "category": "router",
     "wlan24ghz": "b/g/n/ax",
     "wlan50ghz": "a/n/ac/ax",
@@ -1076,15 +766,20 @@
       "-"
     ],
     "bootloader": "U-Boot",
-    "install_url": null,
-    "upgrade_url": null,
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.5/targets/ramips/mt7621/openwrt-25.12.5-ramips-mt7621-tplink_archer-ax23-v1-squashfs-factory.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.5/targets/ramips/mt7621/openwrt-25.12.5-ramips-mt7621-tplink_archer-ax23-v1-squashfs-sysupgrade.bin"
+    ],
     "install_methods": [
-      "U-Boot TFTP recovery"
+      "GUI OEM",
+      "U-Boot web recovery"
     ],
     "comments": null,
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "Router",
-    "switch": "-"
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "MediaTek MT7621DAT"
   },
   {
     "market_title": "TP-Link TL-WR840N 4 Port 300 Mbps Router",
@@ -1261,6 +956,97 @@
     "packagearchitecture": "mips_24kc",
     "devicetype": "WiFi Router",
     "switch": "Realtek RTL8309G"
+  },
+  {
+    "market_title": "Cudy WR3000 4 Port 2976 Mbps Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=Cudy+WR3000",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
+    "brand": "Cudy",
+    "model": "WR3000",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "25.12.6",
+    "cpu": "MediaTek MT7981BA",
+    "ram_mb": "256",
+    "flash_mb": "16",
+    "target": "mediatek/filogic",
+    "ethernet_1g": "4",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7981BA",
+      "MediaTek MT7976CN"
+    ],
+    "device_page": "https://openwrt.org/toh:cudy:wr3000_v1",
+    "category": "router",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-cudy_wr3000-v1-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-cudy_wr3000-v1-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": "New model 2.0 is using a different dual-core CPU known as TRIDuctor clocked at 1.2 Ghz instead of 1.3 Ghz.  OpenWRT is NOT supported on the new WR3000 v2.0 revision !  See Device Page for more info.",
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "MediaTek MT7531AE"
+  },
+  {
+    "market_title": "Xiaomi AX3000T 4 Port 3000 Mbps Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=Xiaomi+AX3000T",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-xiaomi-ax3000t-4-port-3000-mbps-fiyati,710182094.html",
+    "brand": "Xiaomi",
+    "model": "AX3000T",
+    "version": [
+      "RD23",
+      "RD03"
+    ],
+    "supported_rel": "25.12.6",
+    "cpu": "MediaTek MT7981BA",
+    "ram_mb": "256",
+    "flash_mb": "128NAND",
+    "target": "mediatek/filogic",
+    "ethernet_1g": "4",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7981BA",
+      "MediaTek MT7976CN"
+    ],
+    "device_page": "https://openwrt.org/toh:xiaomi:ax3000t",
+    "category": "router",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-xiaomi_mi-router-ax3000t-initramfs-factory.ubi"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-xiaomi_mi-router-ax3000t-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": "model RD03v2 is using CPU Qualcomm IPQ5018, and is not supported by OpenWRT !!",
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "MediaTek MT7531AE"
   },
   {
     "market_title": "TP-Link Deco BE25 3600 Mbps 3'lü Router",
@@ -1684,6 +1470,48 @@
     "switch": "MediaTek MT7531AE"
   },
   {
+    "market_title": "Mikrotik RB5009UG+S+IN 8 Port Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=MikroTik+RB5009UG%2BS%2BIN",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-mikrotik-rb5009ug-s-in-8-port-fiyati,619951349.html",
+    "brand": "MikroTik",
+    "model": "RB5009UG+S+IN",
+    "version": null,
+    "supported_rel": "25.12.6",
+    "cpu": "Marvell Armada 7040 88F7040",
+    "ram_mb": "1024",
+    "flash_mb": "16, 1024NAND",
+    "target": "mvebu/cortexa72",
+    "ethernet_1g": "7",
+    "ethernet_2_5g": "1",
+    "wlan_hardware": [
+      "-"
+    ],
+    "device_page": "https://openwrt.org/toh:mikrotik:rb5009ug_s_in",
+    "category": "router",
+    "wlan24ghz": "-",
+    "wlan50ghz": "-",
+    "wlan60ghz": null,
+    "usbports": [
+      "1x 3.0"
+    ],
+    "bootloader": "RouterBOOT",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa72/openwrt-25.12.6-mvebu-cortexa72-mikrotik_rb5009-initramfs-uImage.itb"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa72/openwrt-25.12.6-mvebu-cortexa72-mikrotik_rb5009-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "Mikrotik TFTP"
+    ],
+    "comments": null,
+    "packagearchitecture": "aarch64_cortex-a72",
+    "devicetype": "Router",
+    "switch": "Marvell 88E6393X"
+  },
+  {
     "market_title": "Asus ZenWiFi BT8 14000 Mbps 3'lü Router",
     "price": "",
     "image_url": "",
@@ -1820,6 +1648,49 @@
     "packagearchitecture": "mipsel_24kc",
     "devicetype": "WiFi Router",
     "switch": "MediaTek MT7628DAN"
+  },
+  {
+    "market_title": "Mikrotik hEX Refresh E50UG 5 Port Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=MikroTik+RB760iGS+%28hEX+S%29",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-mikrotik-hex-refresh-e50ug-5-port-fiyati,932443290.html",
+    "brand": "MikroTik",
+    "model": "RB760iGS (hEX S)",
+    "version": null,
+    "supported_rel": "25.12.3",
+    "cpu": "MediaTek MT7621A",
+    "ram_mb": "256",
+    "flash_mb": "16, microSD",
+    "target": "ramips/mt7621",
+    "ethernet_1g": "5",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "-"
+    ],
+    "device_page": "https://openwrt.org/toh:mikrotik:rb760igs",
+    "category": "router",
+    "wlan24ghz": "-",
+    "wlan50ghz": "-",
+    "wlan60ghz": null,
+    "usbports": [
+      "1x 2.0"
+    ],
+    "bootloader": "RouterBOOT",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.3/targets/ramips/mt7621/openwrt-25.12.3-ramips-mt7621-mikrotik_routerboard-760igs-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.3/targets/ramips/mt7621/openwrt-25.12.3-ramips-mt7621-mikrotik_routerboard-760igs-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "Mikrotik TFTP",
+      "see git-commit"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "Router",
+    "switch": "MediaTek MT7621A"
   },
   {
     "market_title": "Asus ZenWiFi XD5 AX3000 3000 Mbps 3'lü Router",
@@ -1999,51 +1870,6 @@
     "packagearchitecture": "aarch64_cortex-a53",
     "devicetype": "WiFi Router",
     "switch": "Realtek RTL8367S (some units: RTL8367S-VB, not supported)"
-  },
-  {
-    "market_title": "Cudy WR3000 4 Port 2976 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=Cudy+WR3000",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-cudy-wr3000-4-port-2976-mbps-fiyati,263592812.html",
-    "brand": "Cudy",
-    "model": "WR3000",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981BA",
-    "ram_mb": "256",
-    "flash_mb": "16",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "4",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7981BA",
-      "MediaTek MT7976CN"
-    ],
-    "device_page": "https://openwrt.org/toh:cudy:wr3000_v1",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-cudy_wr3000-v1-initramfs-kernel.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-cudy_wr3000-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "New model 2.0 is using a different dual-core CPU known as TRIDuctor clocked at 1.2 Ghz instead of 1.3 Ghz.  OpenWRT is NOT supported on the new WR3000 v2.0 revision !  See Device Page for more info.",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
   },
   {
     "market_title": "TP-Link Deco PX50 3000 Mbps 2'li Router",
@@ -2495,6 +2321,47 @@
     "packagearchitecture": "aarch64_cortex-a53",
     "devicetype": "Router",
     "switch": "-"
+  },
+  {
+    "market_title": "TP-Link Deco X55 3000 Mbps 3'lü Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+AX55",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-x55-3000-mbps-3-lu-fiyati,1566689100.html",
+    "brand": "TP-Link",
+    "model": "AX55",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "snapshot",
+    "cpu": "IPQ5018",
+    "ram_mb": "512",
+    "flash_mb": "128",
+    "target": "qualcommax/ipq50xx",
+    "ethernet_1g": "5",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "IPQ5018 + QCN6122"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:archer_ax55_v1",
+    "category": "router",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "1x 3.0"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": null,
+    "upgrade_url": null,
+    "install_methods": [
+      "Serial",
+      "see devicepage"
+    ],
+    "comments": null,
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "Realtek RTL8367S (some units: RTL8367S-VB, not supported)"
   },
   {
     "market_title": "TP-Link Archer C64 4 Port 1200 Mbps Router",
@@ -3822,6 +3689,51 @@
     "switch": "MediaTek MT7628AN"
   },
   {
+    "market_title": "Cudy M1200 2 Port 1167 Mbps Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=Cudy+M1200",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-cudy-m1200-2-port-1167-mbps-fiyati,258057915.html",
+    "brand": "Cudy",
+    "model": "M1200",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "25.12.2",
+    "cpu": "MediaTek MT7628AN",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ramips/mt76x8",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7628AN",
+      "MediaTek MT7613BEN"
+    ],
+    "device_page": null,
+    "category": "router",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-cudy_m1200-v1-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "-"
+  },
+  {
     "market_title": "Asus RT-AC1200 V2 1200 Mbps Router",
     "price": "",
     "image_url": "",
@@ -4006,7 +3918,7 @@
     "brand": "TP-Link",
     "model": "RE6000XD",
     "version": null,
-    "supported_rel": "25.12.3",
+    "supported_rel": "25.12.6",
     "cpu": "MediaTek MT7986BLA",
     "ram_mb": "512",
     "flash_mb": "128NAND",
@@ -4027,10 +3939,10 @@
     ],
     "bootloader": "U-Boot",
     "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/mediatek/filogic/openwrt-25.12.3-mediatek-filogic-tplink_re6000xd-initramfs-kernel.bin"
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-tplink_re6000xd-initramfs-kernel.bin"
     ],
     "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/mediatek/filogic/openwrt-25.12.3-mediatek-filogic-tplink_re6000xd-squashfs-sysupgrade.bin"
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-tplink_re6000xd-squashfs-sysupgrade.bin"
     ],
     "install_methods": [
       "U-Boot TFTP + serial recovery"
@@ -4122,51 +4034,6 @@
     "packagearchitecture": "mipsel_24kc",
     "devicetype": "Router",
     "switch": "MediaTek MT7621AT"
-  },
-  {
-    "market_title": "GL.iNet GL-MT300N-V2 1 Port 300 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=GL.iNet+GL-AR300M-Lite",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-gl-inet-gl-mt300n-v2-1-port-300-mbps-fiyati,504805252.html",
-    "brand": "GL.iNet",
-    "model": "GL-AR300M-Lite",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.2",
-    "cpu": "Qualcomm Atheros QCA9531",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ath79/generic",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "Qualcomm Atheros QCA9531"
-    ],
-    "device_page": "https://openwrt.org/toh:gl.inet:gl-ar300m_lite",
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "-",
-    "wlan60ghz": null,
-    "usbports": [
-      "1x 2.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ath79/generic/openwrt-25.12.2-ath79-generic-glinet_gl-ar300m-lite-squashfs-sysupgrade.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ath79/generic/openwrt-25.12.2-ath79-generic-glinet_gl-ar300m-lite-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "Sysupgrade",
-      "see git-commit"
-    ],
-    "comments": "USB power can not be controlled via GPIO, see OEM website.",
-    "packagearchitecture": "mips_24kc",
-    "devicetype": "Travel Router",
-    "switch": "Qualcomm Atheros QCA9531"
   },
   {
     "market_title": "Cudy WR1300E 3 Port 1200 Mbps Router",
@@ -4293,49 +4160,6 @@
       "U-Boot TFTP + serial recovery"
     ],
     "comments": "Officially can be flashed only using method with a serial connection and TFTP. There is another unofficial tested method with trx image. Please read forum support thread.",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
-  },
-  {
-    "market_title": "Asus ExpertWiFi EBR63 4 Port 3000 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-AX3000S",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-expertwifi-ebr63-4-port-3000-mbps-fiyati,470483674.html",
-    "brand": "ASUS",
-    "model": "RT-AX3000S",
-    "version": null,
-    "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981B",
-    "ram_mb": "256",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7981B",
-      "Mediatek MT7976DAN"
-    ],
-    "device_page": "https://openwrt.org/toh:asus:rt-ax57m",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-initramfs.trx"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "Multiple models with identicle hardware and firmware images: RT-AX57M / RT-AX54HP V2 / RT-AX1800HP V2 / RT-AX1800S V2 / RT-AX3000S",
     "packagearchitecture": "aarch64_cortex-a53",
     "devicetype": "WiFi Router",
     "switch": "MediaTek MT7531AE"
@@ -4839,7 +4663,7 @@
     "brand": "Xiaomi",
     "model": "AX3200",
     "version": null,
-    "supported_rel": "25.12.4",
+    "supported_rel": "25.12.6",
     "cpu": "MediaTek MT7622B",
     "ram_mb": "256",
     "flash_mb": "128NAND",
@@ -4860,10 +4684,10 @@
     ],
     "bootloader": "U-Boot",
     "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/mediatek/mt7622/openwrt-25.12.4-mediatek-mt7622-xiaomi_redmi-router-ax6s-factory.bin"
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622-xiaomi_redmi-router-ax6s-factory.bin"
     ],
     "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/mediatek/mt7622/openwrt-25.12.4-mediatek-mt7622-xiaomi_redmi-router-ax6s-squashfs-sysupgrade.itb"
+      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622-xiaomi_redmi-router-ax6s-squashfs-sysupgrade.itb"
     ],
     "install_methods": [
       "see devicepage",
@@ -5545,51 +5369,6 @@
     "switch": "MediaTek MT7531AE"
   },
   {
-    "market_title": "Asus RT-AX55 4 Port 1800 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-AX1800S+%2F+RT-AX1800HP",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-rt-ax55-4-port-1800-mbps-fiyati,805201062.html",
-    "brand": "ASUS",
-    "model": "RT-AX1800S / RT-AX1800HP",
-    "version": [
-      "V2"
-    ],
-    "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981B",
-    "ram_mb": "256",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7981B",
-      "Mediatek MT7976DAN"
-    ],
-    "device_page": "https://openwrt.org/toh:asus:rt-ax57m",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-initramfs.trx"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "Multiple models with identicle hardware and firmware images: RT-AX57M / RT-AX54HP V2 / RT-AX1800HP V2 / RT-AX1800S V2 / RT-AX3000S",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
-  },
-  {
     "market_title": "Ubiquiti USG-PRO-4 4 Port Router",
     "price": "",
     "image_url": "",
@@ -5598,7 +5377,7 @@
     "brand": "Ubiquiti",
     "model": "UniFi Security Gateway Pro (USG-Pro-4)",
     "version": null,
-    "supported_rel": "24.10.5",
+    "supported_rel": "25.12.6",
     "cpu": "Cavium CN6120",
     "ram_mb": "2048",
     "flash_mb": "eMMC",
@@ -5618,10 +5397,10 @@
     ],
     "bootloader": "U-Boot",
     "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/octeon/generic/openwrt-25.12.2-octeon-generic-ubnt_edgerouter-initramfs-kernel.bin"
+      "https://downloads.openwrt.org/releases/25.12.6/targets/octeon/generic/openwrt-25.12.6-octeon-generic-ubnt_edgerouter-initramfs-kernel.bin"
     ],
     "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/octeon/generic/openwrt-25.12.2-octeon-generic-ubnt_edgerouter-squashfs-sysupgrade.tar"
+      "https://downloads.openwrt.org/releases/25.12.6/targets/octeon/generic/openwrt-25.12.6-octeon-generic-ubnt_edgerouter-squashfs-sysupgrade.tar"
     ],
     "install_methods": [
       "USB"
@@ -6085,53 +5864,6 @@
     "switch": "Qualcomm Atheros QCA8337"
   },
   {
-    "market_title": "TP-Link Deco-M3-2P 2 Port 1200 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m3-2p-2-port-1200-mbps-fiyati,1053944504.html",
-    "brand": "TP-Link",
-    "model": "Archer C5 AC1200",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.4",
-    "cpu": "Qualcomm Atheros QCA9558",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ath79/generic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "Qualcomm Atheros QCA9558",
-      "Qualcomm Atheros QCA9880-BR4A"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": null,
-    "usbports": [
-      "2x 2.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "GUI OEM",
-      "U-Boot TFTP recovery",
-      "see devicepage"
-    ],
-    "comments": "Hardware identical to Archer C7 v2",
-    "packagearchitecture": "mips_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "Atheros AR8327N"
-  },
-  {
     "market_title": "Mikrotik hAP AC2 RBD52G-5HACD2HND 5 Port 1200 Mbps Router",
     "price": "",
     "image_url": "",
@@ -6172,51 +5904,6 @@
     "packagearchitecture": "arm_cortex-a7_neon-vfpv4",
     "devicetype": "WiFi AP",
     "switch": "Qualcomm Atheros QCA8075"
-  },
-  {
-    "market_title": "Asus ZenWiFi XD4 Plus Siyah 1800 Mbps 2'li Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-AX1800S+%2F+RT-AX1800HP",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xd4-plus-siyah-1800-mbps-2-li-fiyati,979544432.html",
-    "brand": "ASUS",
-    "model": "RT-AX1800S / RT-AX1800HP",
-    "version": [
-      "V2"
-    ],
-    "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981B",
-    "ram_mb": "256",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7981B",
-      "Mediatek MT7976DAN"
-    ],
-    "device_page": "https://openwrt.org/toh:asus:rt-ax57m",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-initramfs.trx"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "Multiple models with identicle hardware and firmware images: RT-AX57M / RT-AX54HP V2 / RT-AX1800HP V2 / RT-AX1800S V2 / RT-AX3000S",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
   },
   {
     "market_title": "Xiaomi Mi AIoT AX3600 3 Port 2976 Mbps Router",
@@ -6263,51 +5950,6 @@
     "switch": "Qualcomm Atheros QCA8075"
   },
   {
-    "market_title": "Asus ZenWiFi AX Mini XD4 3'lü 1800 Mbps Router",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-AX1800S+%2F+RT-AX1800HP",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-ax-mini-xd4-3-lu-1800-mbps-fiyati,900126128.html",
-    "brand": "ASUS",
-    "model": "RT-AX1800S / RT-AX1800HP",
-    "version": [
-      "V2"
-    ],
-    "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981B",
-    "ram_mb": "256",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7981B",
-      "Mediatek MT7976DAN"
-    ],
-    "device_page": "https://openwrt.org/toh:asus:rt-ax57m",
-    "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-initramfs.trx"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "Multiple models with identicle hardware and firmware images: RT-AX57M / RT-AX54HP V2 / RT-AX1800HP V2 / RT-AX1800S V2 / RT-AX3000S",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
-  },
-  {
     "market_title": "Asus RT-AC57U V3 4 Port 1200 Mbps Router",
     "price": "",
     "image_url": "",
@@ -6352,96 +5994,131 @@
     "switch": "Qualcomm Atheros QCA8337"
   },
   {
-    "market_title": "Asus ZenWiFi XD4 Plus 1800 Mbps 2'li Router",
+    "market_title": "TP-Link Archer C86 4 Port 1900 Mbps Router",
     "price": "",
     "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-AX1800S+%2F+RT-AX1800HP",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-zenwifi-xd4-plus-1800-mbps-2-li-fiyati,850303036.html",
-    "brand": "ASUS",
-    "model": "RT-AX1800S / RT-AX1800HP",
-    "version": [
-      "V2"
-    ],
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+OnHub+TGR1900",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-archer-c86-4-port-1900-mbps-fiyati,509200145.html",
+    "brand": "TP-Link",
+    "model": "OnHub TGR1900",
+    "version": null,
     "supported_rel": "25.12.6",
-    "cpu": "MediaTek MT7981B",
-    "ram_mb": "256",
-    "flash_mb": "128NAND",
-    "target": "mediatek/filogic",
-    "ethernet_1g": "5",
+    "cpu": "Qualcomm Atheros IPQ8064",
+    "ram_mb": "1024",
+    "flash_mb": "8, eMMC",
+    "target": "ipq806x/chromium",
+    "ethernet_1g": "2",
     "ethernet_2_5g": "-",
     "wlan_hardware": [
-      "MediaTek MT7981B",
-      "Mediatek MT7976DAN"
+      "2x Qualcomm Atheros QCA9880",
+      "Qualcomm Atheros QCA9882"
     ],
-    "device_page": "https://openwrt.org/toh:asus:rt-ax57m",
+    "device_page": "https://openwrt.org/inbox:toh:google:onhub_tp-link_tgr1900",
     "category": "router",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": "-",
+    "usbports": [
+      "1x 3.0"
+    ],
+    "bootloader": "Coreboot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/ipq806x/chromium/openwrt-25.12.6-ipq806x-chromium-tplink_onhub-squashfs-factory.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/ipq806x/chromium/openwrt-25.12.6-ipq806x-chromium-tplink_onhub-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see devicepage"
+    ],
+    "comments": "Bluetooth 4.0, ZigBee, TPM 1.2, Speaker. 4GB eMMC",
+    "packagearchitecture": "arm_cortex-a15_neon-vfpv4",
+    "devicetype": "WiFi Router",
+    "switch": "Qualcomm Atheros QCA8337"
+  },
+  {
+    "market_title": "TP-Link Deco M5-2P 2 Port 1300 Mbps 2'li Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+M5",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-tp-link-deco-m5-2p-2-li-2-port-1300-mbps-fiyati,661929774.html",
+    "brand": "TP-Link",
+    "model": "Deco M5",
+    "version": [
+      "v3"
+    ],
+    "supported_rel": "snapshot",
+    "cpu": "Qualcomm IPQ4019",
+    "ram_mb": "256",
+    "flash_mb": "32",
+    "target": "ipq40xx/generic",
+    "ethernet_1g": "2",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Qualcomm Atheros IPQ4019"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:deco_m5",
+    "category": "router",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
     "wlan60ghz": "-",
     "usbports": [
       "-"
     ],
     "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-initramfs.trx"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-asus_rt-ax57m-squashfs-sysupgrade.bin"
-    ],
+    "install_url": null,
+    "upgrade_url": null,
     "install_methods": [
-      "see git-commit"
+      "U-Boot web recovery"
     ],
-    "comments": "Multiple models with identicle hardware and firmware images: RT-AX57M / RT-AX54HP V2 / RT-AX1800HP V2 / RT-AX1800S V2 / RT-AX3000S",
-    "packagearchitecture": "aarch64_cortex-a53",
+    "comments": null,
+    "packagearchitecture": "arm_cortex-a7_neon-vfpv4",
     "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7531AE"
+    "switch": null
   },
   {
-    "market_title": "TP-Link Archer VR300 4 Port 1200 Mbps 5GHz VDSL2 Modem",
+    "market_title": "Mikrotik RB912UAG-5HPnD-OUT Router",
     "price": "",
     "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+C5+AC1200",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-vr300-1200mbps-vdsl2-fiyati,282052642.html",
-    "brand": "TP-Link",
-    "model": "Archer C5 AC1200",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.4",
-    "cpu": "Qualcomm Atheros QCA9558",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ath79/generic",
-    "ethernet_1g": "5",
+    "epey_url": "https://www.epey.com/arama/?q=MikroTik+RB912UAG-5HPnd",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-mikrotik-rb912uag-5hpnd-out-fiyati,2336747.html",
+    "brand": "MikroTik",
+    "model": "RB912UAG-5HPnd",
+    "version": null,
+    "supported_rel": "25.12.0",
+    "cpu": "Atheros AR9342",
+    "ram_mb": "64",
+    "flash_mb": "128NAND",
+    "target": "ath79/mikrotik",
+    "ethernet_1g": "1",
     "ethernet_2_5g": "-",
     "wlan_hardware": [
-      "Qualcomm Atheros QCA9558",
-      "Qualcomm Atheros QCA9880-BR4A"
+      "Atheros AR9342-BL1A",
+      "1x mini-PCIe"
     ],
-    "device_page": "https://openwrt.org/toh:tp-link:archer-c5-c7-wdr7500",
-    "category": "modem",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
+    "device_page": "https://openwrt.org/toh:mikrotik:rb91xg_5hpnd",
+    "category": "router",
+    "wlan24ghz": "-",
+    "wlan50ghz": "a/n",
     "wlan60ghz": null,
     "usbports": [
-      "2x 2.0"
+      "1x 2.0"
     ],
-    "bootloader": "U-Boot",
+    "bootloader": "RouterBOOT",
     "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-factory.bin"
+      "https://downloads.openwrt.org/releases/25.12.0/targets/ath79/mikrotik/openwrt-25.12.0-ath79-mikrotik-mikrotik_routerboard-912uag-2hpnd-initramfs-kernel.bin"
     ],
     "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.4/targets/ath79/generic/openwrt-25.12.4-ath79-generic-tplink_archer-c5-v1-squashfs-sysupgrade.bin"
+      "https://downloads.openwrt.org/releases/25.12.0/targets/ath79/mikrotik/openwrt-25.12.0-ath79-mikrotik-mikrotik_routerboard-912uag-2hpnd-squashfs-sysupgrade.bin"
     ],
     "install_methods": [
-      "GUI OEM",
-      "U-Boot TFTP recovery",
+      "Mikrotik TFTP",
       "see devicepage"
     ],
-    "comments": "Hardware identical to Archer C7 v2",
+    "comments": null,
     "packagearchitecture": "mips_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "Atheros AR8327N"
+    "devicetype": "Single Board Computer",
+    "switch": null
   },
   {
     "market_title": "TP-Link VC220-G3U 4 Port 1200 Mbps 5GHz VDSL2 Modem",
@@ -6491,49 +6168,6 @@
     "switch": "Atheros AR8327N"
   },
   {
-    "market_title": "TP-Link M8550 5G LTE Taşınabilir Modem",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X80-5G",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-m8550-5g-lte-tasinabilir-fiyati,1472473120.html",
-    "brand": "TP-Link",
-    "model": "Deco X80-5G",
-    "version": [
-      "v1"
-    ],
-    "supported_rel": "25.12.3",
-    "cpu": "Qualcomm IPQ8074A",
-    "ram_mb": "512",
-    "flash_mb": "128NAND",
-    "target": "qualcommax/ipq807x",
-    "ethernet_1g": "1",
-    "ethernet_2_5g": "1",
-    "wlan_hardware": [
-      "Qualcomm QCN5024",
-      "Qualcomm QCN5054"
-    ],
-    "device_page": "https://openwrt.org/toh:tp-link:deco_x80-5g_v1",
-    "category": "modem",
-    "wlan24ghz": "b/g/n/ax",
-    "wlan50ghz": "a/n/ac/ax",
-    "wlan60ghz": "-",
-    "usbports": null,
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-factory.ubi"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "see git-commit"
-    ],
-    "comments": "From TP-Link websites: It appears that US version is in black color, whereas EU & other region version is in white color.  Both are in version v1.  It is not clear if there is any hardware difference among them - eg. 5G mmwave -vs- 5G NR.   OEM firmware from a different region may NOT be applicable to your region device.   Please take precaution on backup OEM firmware for your device, or search for OEM firmware in the -CORRECT REGION- on TP-Link website..",
-    "packagearchitecture": "aarch64_cortex-a53",
-    "devicetype": "WiFi Router",
-    "switch": "-"
-  },
-  {
     "market_title": "TP-Link TL-MR6400 4 Port 300 Mbps 4G Modem",
     "price": "",
     "image_url": "",
@@ -6576,6 +6210,51 @@
     "packagearchitecture": "mipsel_24kc",
     "devicetype": "WiFi Router",
     "switch": "MediaTek MT7628N"
+  },
+  {
+    "market_title": "TP-Link Archer MR600 4 Port 1200 Mbps Mobil Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Archer+MR600",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-archer-mr600-4-port-1200-mbps-fiyati,548247722.html",
+    "brand": "TP-Link",
+    "model": "Archer MR600",
+    "version": [
+      "v2 (EU)"
+    ],
+    "supported_rel": "25.12.2",
+    "cpu": "MediaTek MT7621DAT",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ramips/mt7621",
+    "ethernet_1g": "4",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7603EN",
+      "MediaTek MT7613BEN"
+    ],
+    "device_page": null,
+    "category": "modem",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt7621/openwrt-25.12.2-ramips-mt7621-tplink_mr600-v2-eu-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt7621/openwrt-25.12.2-ramips-mt7621-tplink_mr600-v2-eu-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "MediaTek MT7530 in MT7621DAT"
   },
   {
     "market_title": "Mercusys MT110 150 Mbps 4G Taşınabilir Modem",
@@ -6715,6 +6394,51 @@
     "switch": null
   },
   {
+    "market_title": "Mercusys MB110-4G 300 Mbps 4G LTE Mobil Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=MERCUSYS+MB130-4G",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-mercusys-mb110-4g-300-mbps-4g-lte-fiyati,939469116.html",
+    "brand": "MERCUSYS",
+    "model": "MB130-4G",
+    "version": [
+      "V1"
+    ],
+    "supported_rel": "25.12.2",
+    "cpu": "MediaTek MT7628AN",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ramips/mt76x8",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7628AN",
+      "MediaTek MT7663"
+    ],
+    "device_page": null,
+    "category": "modem",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-tftp-recovery.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "Modem",
+    "switch": "MediaTek MT7628AN"
+  },
+  {
     "market_title": "Mercusys MB115-4G 3 Port 300 Mbps Mobil Modem",
     "price": "",
     "image_url": "",
@@ -6758,6 +6482,45 @@
     "packagearchitecture": "mipsel_24kc",
     "devicetype": "Modem",
     "switch": "MediaTek MT7628AN"
+  },
+  {
+    "market_title": "Xiaomi 5G CPE Pro 5400 Mbps Mobil Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=Xiaomi+Redmi+AX5400",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-xiaomi-5g-cpe-pro-5400-mbps-fiyati,747864777.html",
+    "brand": "Xiaomi",
+    "model": "Redmi AX5400",
+    "version": null,
+    "supported_rel": "snapshot",
+    "cpu": "Qualcomm IPQ5018",
+    "ram_mb": "512",
+    "flash_mb": "128NAND",
+    "target": "qualcommax/ipq50xx",
+    "ethernet_1g": "4",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Qualcomm IPQ5018",
+      "Qualcomm QCN9024"
+    ],
+    "device_page": null,
+    "category": "modem",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": null,
+    "upgrade_url": null,
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": null,
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "Qualcomm Atheros QCA8337"
   },
   {
     "market_title": "TP-Link Archer VR2100 4 Port 2100 Mbps 5GHz VDSL2 Modem",
@@ -7028,6 +6791,49 @@
     "switch": "Atheros AR8327N"
   },
   {
+    "market_title": "TP-Link VX230V 4 Port 1800 Mbps 5GHz VDSL2 Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=TP-Link+Deco+X80-5G",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-tp-link-vx230v-ax1800-1800-mbps-vdsl-2-fiyati,269345183.html",
+    "brand": "TP-Link",
+    "model": "Deco X80-5G",
+    "version": [
+      "v1"
+    ],
+    "supported_rel": "25.12.3",
+    "cpu": "Qualcomm IPQ8074A",
+    "ram_mb": "512",
+    "flash_mb": "128NAND",
+    "target": "qualcommax/ipq807x",
+    "ethernet_1g": "1",
+    "ethernet_2_5g": "1",
+    "wlan_hardware": [
+      "Qualcomm QCN5024",
+      "Qualcomm QCN5054"
+    ],
+    "device_page": "https://openwrt.org/toh:tp-link:deco_x80-5g_v1",
+    "category": "modem",
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "usbports": null,
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-factory.ubi"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.3/targets/qualcommax/ipq807x/openwrt-25.12.3-qualcommax-ipq807x-tplink_deco-x80-5g-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": "From TP-Link websites: It appears that US version is in black color, whereas EU & other region version is in white color.  Both are in version v1.  It is not clear if there is any hardware difference among them - eg. 5G mmwave -vs- 5G NR.   OEM firmware from a different region may NOT be applicable to your region device.   Please take precaution on backup OEM firmware for your device, or search for OEM firmware in the -CORRECT REGION- on TP-Link website..",
+    "packagearchitecture": "aarch64_cortex-a53",
+    "devicetype": "WiFi Router",
+    "switch": "-"
+  },
+  {
     "market_title": "Asus DSL-AC51 2 Port 750 Mbps 5GHz VDSL2 Modem",
     "price": "",
     "image_url": "",
@@ -7164,6 +6970,51 @@
     "packagearchitecture": "aarch64_cortex-a53",
     "devicetype": "WiFi Router",
     "switch": "MediaTek MT7531AE"
+  },
+  {
+    "market_title": "Mercusys MB230-4G 2 Port 1200 Mbps Mobil Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=MERCUSYS+MB130-4G",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-mercusys-mb230-4g-2-port-1200-mbps-fiyati,928250564.html",
+    "brand": "MERCUSYS",
+    "model": "MB130-4G",
+    "version": [
+      "V1"
+    ],
+    "supported_rel": "25.12.2",
+    "cpu": "MediaTek MT7628AN",
+    "ram_mb": "128",
+    "flash_mb": "16",
+    "target": "ramips/mt76x8",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7628AN",
+      "MediaTek MT7663"
+    ],
+    "device_page": null,
+    "category": "modem",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": "-",
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-tftp-recovery.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-mercusys_mb130-4g-v1-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "see git-commit"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "Modem",
+    "switch": "MediaTek MT7628AN"
   },
   {
     "market_title": "Cudy LT400 4 Port 1200 Mbps 4G LTE Mobil Modem",
@@ -7430,50 +7281,6 @@
     "switch": "Qualcomm Atheros QCA8337"
   },
   {
-    "market_title": "Asus DSL-AC56U 1200 Mbps VDSL2 Modem",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-AC1200GE",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-asus-dsl-ac56u-1200-mbps-vdsl2-fiyati,6022506.html",
-    "brand": "ASUS",
-    "model": "RT-AC1200GE",
-    "version": null,
-    "supported_rel": "25.12.2",
-    "cpu": "Qualcomm QCN5502",
-    "ram_mb": "128",
-    "flash_mb": "16",
-    "target": "ath79/generic",
-    "ethernet_1g": "5",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "Qualcomm QCN5502",
-      "Qualcomm Atheros QCA9888"
-    ],
-    "device_page": "https://openwrt.org/https:openwrt.org:inbox:toh:asus:rt-ac59u_v1",
-    "category": "modem",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "a/n/ac",
-    "wlan60ghz": "-",
-    "usbports": [
-      "1x 2.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ath79/generic/openwrt-25.12.2-ath79-generic-asus_rt-ac59u-squashfs-factory.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ath79/generic/openwrt-25.12.2-ath79-generic-asus_rt-ac59u-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "TFTP generic",
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mips_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "Qualcomm Atheros QCA8337"
-  },
-  {
     "market_title": "TP-Link Archer VR300 V2 4 Port 1200 Mbps 5GHz VDSL2 Modem",
     "price": "",
     "image_url": "",
@@ -7519,51 +7326,6 @@
     "packagearchitecture": "mips_24kc",
     "devicetype": "WiFi Router",
     "switch": "Atheros AR8327N"
-  },
-  {
-    "market_title": "Asus DSL-N12E 300 Mbps ADSL Modem",
-    "price": "",
-    "image_url": "",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-N12+VP",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-asus-dsl-n12e-300-mbps-adsl-fiyati,824672.html",
-    "brand": "ASUS",
-    "model": "RT-N12 VP",
-    "version": [
-      "B1"
-    ],
-    "supported_rel": "25.12.2",
-    "cpu": "MediaTek MT7628NN",
-    "ram_mb": "32",
-    "flash_mb": "8",
-    "target": "ramips/mt76x8",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7628NN"
-    ],
-    "device_page": "https://openwrt.org/toh:asus:rt-n12_vp_b1",
-    "category": "modem",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "-",
-    "wlan60ghz": null,
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-asus_rt-n12-vp-b1-squashfs-sysupgrade.bin"
-    ],
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/25.12.2/targets/ramips/mt76x8/openwrt-25.12.2-ramips-mt76x8-asus_rt-n12-vp-b1-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "U-Boot TFTP recovery",
-      "see git-commit"
-    ],
-    "comments": null,
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "MediaTek MT7628NN"
   },
   {
     "market_title": "Tp-Link M7750  600 Mbps Lte-Advanced Mobile Wifi  4g CAT12 Modem  Çift Bant 867 Mbps + 300 Mbps",
@@ -7740,94 +7502,6 @@
     "switch": "-"
   },
   {
-    "market_title": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
-    "price": "5.005,42 TL",
-    "image_url": "https://cdn.akakce.com/x/zyxel/zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=ZyXEL+Keenetic+4G+III",
-    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
-    "brand": "ZyXEL",
-    "model": "Keenetic 4G III",
-    "version": [
-      "rev. B"
-    ],
-    "supported_rel": "EOL",
-    "cpu": "MediaTek MT7628NN",
-    "ram_mb": "64",
-    "flash_mb": "16",
-    "target": "ramips/mt76x8",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "MediaTek MT7628N"
-    ],
-    "device_page": null,
-    "category": "modem",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "-",
-    "wlan60ghz": null,
-    "usbports": [
-      "1x 2.0"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": [
-      "https://inf.labz.ru/keenetic/k4g3b-OpenWrt.zip"
-    ],
-    "upgrade_url": [
-      "https://inf.labz.ru/keenetic/openwrt-19.07.5-ramips-mt76x8-zyxel_keenetic-k4g3b-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "U-Boot TFTP recovery",
-      "see git-commit"
-    ],
-    "comments": "https://telegra.ph/OpenWrt-for-ZyXEL-Keenetic-4G-III-revB-01-18",
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": null
-  },
-  {
-    "market_title": "Asus RT-BE88U 10 Port 7200 Mbps Router",
-    "price": "16.599,00 TL",
-    "image_url": "https://cdn.akakce.com/x/asus/asus-rt-be88u-10-port-7200-mbps.jpg",
-    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-N10%2B",
-    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-rt-be88u-10-port-7200-mbps-fiyati,741925575.html",
-    "brand": "ASUS",
-    "model": "RT-N10+",
-    "version": [
-      "B1"
-    ],
-    "supported_rel": "EOL",
-    "cpu": "Ralink RT3050F",
-    "ram_mb": "32",
-    "flash_mb": "4",
-    "target": "ramips/rt305x",
-    "ethernet_1g": "-",
-    "ethernet_2_5g": "-",
-    "wlan_hardware": [
-      "Ralink RT3050"
-    ],
-    "device_page": "https://openwrt.org/toh:asus:rt-n10plus",
-    "category": "router",
-    "wlan24ghz": "b/g/n",
-    "wlan50ghz": "-",
-    "wlan60ghz": null,
-    "usbports": [
-      "-"
-    ],
-    "bootloader": "U-Boot",
-    "install_url": null,
-    "upgrade_url": [
-      "https://downloads.openwrt.org/releases/18.06.9/targets/ramips/rt305x/openwrt-18.06.9-ramips-rt305x-rt-n10-plus-squashfs-sysupgrade.bin"
-    ],
-    "install_methods": [
-      "U-Boot TFTP recovery",
-      "see devicepage"
-    ],
-    "comments": "ASUS RT-N10P != ASUS RT-N10+ / ASUS RT-N10plus; Image build disabled in master with commit d7d46da938e3",
-    "packagearchitecture": "mipsel_24kc",
-    "devicetype": "WiFi Router",
-    "switch": "Ralink RT3050"
-  },
-  {
     "market_title": "D-Link N300 DIR-612M 2 Port 300 Mbps Router",
     "price": "",
     "image_url": "",
@@ -7872,6 +7546,49 @@
     "packagearchitecture": "mipsel_24kc",
     "devicetype": "WiFi Router",
     "switch": "Ralink RT5350"
+  },
+  {
+    "market_title": "Asus RT-BE88U 10 Port 7200 Mbps Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=ASUS+RT-N10%2B",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-asus-rt-be88u-10-port-7200-mbps-fiyati,741925575.html",
+    "brand": "ASUS",
+    "model": "RT-N10+",
+    "version": [
+      "B1"
+    ],
+    "supported_rel": "EOL",
+    "cpu": "Ralink RT3050F",
+    "ram_mb": "32",
+    "flash_mb": "4",
+    "target": "ramips/rt305x",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Ralink RT3050"
+    ],
+    "device_page": "https://openwrt.org/toh:asus:rt-n10plus",
+    "category": "router",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "-",
+    "wlan60ghz": null,
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": null,
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/18.06.9/targets/ramips/rt305x/openwrt-18.06.9-ramips-rt305x-rt-n10-plus-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "U-Boot TFTP recovery",
+      "see devicepage"
+    ],
+    "comments": "ASUS RT-N10P != ASUS RT-N10+ / ASUS RT-N10plus; Image build disabled in master with commit d7d46da938e3",
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "Ralink RT3050"
   },
   {
     "market_title": "TP-Link Archer C24 750 Mbps Router",
@@ -8315,6 +8032,97 @@
     "switch": "Ralink RT3052F"
   },
   {
+    "market_title": "D-Link DIR-300A 4 Port 150 Mbps Router",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=D-Link+DIR-300",
+    "akakce_search_url": "https://www.akakce.com/router/en-ucuz-d-link-dir-300a-4-port-150-mbps-fiyati,6696863.html",
+    "brand": "D-Link",
+    "model": "DIR-300",
+    "version": [
+      "B5",
+      "B6",
+      "B7"
+    ],
+    "supported_rel": "EOL",
+    "cpu": "Ralink RT5350",
+    "ram_mb": "32",
+    "flash_mb": "4",
+    "target": "ramips/rt305x",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Ralink RT5350"
+    ],
+    "device_page": "https://openwrt.org/toh:d-link:dir-300revb",
+    "category": "router",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "-",
+    "wlan60ghz": null,
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/18.06.9/targets/ramips/rt305x/openwrt-18.06.9-ramips-rt305x-dir-300-b7-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/18.06.9/targets/ramips/rt305x/openwrt-18.06.9-ramips-rt305x-dir-300-b7-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "SD card"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "Ralink RT5350"
+  },
+  {
+    "market_title": "Zyxel LTE2566-M634 5GHz 4G Taşınabilir Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=ZyXEL+Keenetic+4G+III",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-zyxel-lte2566-m634-4g-lte-a-wi-fi-mobil-fiyati,706186599.html",
+    "brand": "ZyXEL",
+    "model": "Keenetic 4G III",
+    "version": [
+      "rev. B"
+    ],
+    "supported_rel": "EOL",
+    "cpu": "MediaTek MT7628NN",
+    "ram_mb": "64",
+    "flash_mb": "16",
+    "target": "ramips/mt76x8",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "MediaTek MT7628N"
+    ],
+    "device_page": null,
+    "category": "modem",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "-",
+    "wlan60ghz": null,
+    "usbports": [
+      "1x 2.0"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://inf.labz.ru/keenetic/k4g3b-OpenWrt.zip"
+    ],
+    "upgrade_url": [
+      "https://inf.labz.ru/keenetic/openwrt-19.07.5-ramips-mt76x8-zyxel_keenetic-k4g3b-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "U-Boot TFTP recovery",
+      "see git-commit"
+    ],
+    "comments": "https://telegra.ph/OpenWrt-for-ZyXEL-Keenetic-4G-III-revB-01-18",
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": null
+  },
+  {
     "market_title": "Zyxel WAH7601 300 Mbps 4G Taşınabilir Modem",
     "price": "",
     "image_url": "",
@@ -8501,6 +8309,52 @@
     "image_url": "",
     "epey_url": "https://www.epey.com/arama/?q=D-Link+DIR-300",
     "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-d-link-dwr-m920-n300-4-port-300-mbps-4g-lte-fiyati,902128130.html",
+    "brand": "D-Link",
+    "model": "DIR-300",
+    "version": [
+      "B5",
+      "B6",
+      "B7"
+    ],
+    "supported_rel": "EOL",
+    "cpu": "Ralink RT5350",
+    "ram_mb": "32",
+    "flash_mb": "4",
+    "target": "ramips/rt305x",
+    "ethernet_1g": "-",
+    "ethernet_2_5g": "-",
+    "wlan_hardware": [
+      "Ralink RT5350"
+    ],
+    "device_page": "https://openwrt.org/toh:d-link:dir-300revb",
+    "category": "modem",
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "-",
+    "wlan60ghz": null,
+    "usbports": [
+      "-"
+    ],
+    "bootloader": "U-Boot",
+    "install_url": [
+      "https://downloads.openwrt.org/releases/18.06.9/targets/ramips/rt305x/openwrt-18.06.9-ramips-rt305x-dir-300-b7-initramfs-kernel.bin"
+    ],
+    "upgrade_url": [
+      "https://downloads.openwrt.org/releases/18.06.9/targets/ramips/rt305x/openwrt-18.06.9-ramips-rt305x-dir-300-b7-squashfs-sysupgrade.bin"
+    ],
+    "install_methods": [
+      "SD card"
+    ],
+    "comments": null,
+    "packagearchitecture": "mipsel_24kc",
+    "devicetype": "WiFi Router",
+    "switch": "Ralink RT5350"
+  },
+  {
+    "market_title": "D-Link DSL-224 4 Port 300 Mbps VDSL2 Modem",
+    "price": "",
+    "image_url": "",
+    "epey_url": "https://www.epey.com/arama/?q=D-Link+DIR-300",
+    "akakce_search_url": "https://www.akakce.com/modem/en-ucuz-d-link-dsl-224-n300-vdsl2-2400-mhz-fiyati,1066961590.html",
     "brand": "D-Link",
     "model": "DIR-300",
     "version": [
