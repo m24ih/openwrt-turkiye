@@ -17384,7 +17384,7 @@
     "cpumhz": "900",
     "commentinstallation": null,
     "commentrecovery": null,
-    "comments": null,
+    "comments": "Some wifi of same models or series doesnt show bootlog it was restricted by ISP",
     "commentsavports": null,
     "commentsusbsataports": null,
     "commentsnetworkports": null,
@@ -17428,7 +17428,7 @@
       "1"
     ],
     "picture": [
-      "media:example:genericrouter1.png"
+      "media:dasan:h660gm-a.png"
     ],
     "powersupply": "12 VDC, 1A via barrel",
     "rammb": "256",
@@ -95408,7 +95408,7 @@
     "availability": "Discontinued",
     "bluetooth": "-",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": "2",
     "cpu": "Freescale P2020",
     "cpucores": "2",
@@ -95454,7 +95454,7 @@
     ],
     "jtag": "No",
     "ledcount": "8",
-    "model": "Turris",
+    "model": "Turris 1.x",
     "modem": "-",
     "oemdevicehomepageurl": null,
     "owrt_forum_topic_url": null,
@@ -95562,7 +95562,7 @@
     ],
     "jtag": null,
     "ledcount": "8",
-    "model": "Turris",
+    "model": "Turris 1.x",
     "modem": "-",
     "oemdevicehomepageurl": null,
     "owrt_forum_topic_url": null,
@@ -95627,7 +95627,7 @@
     "availability": "Available 2024",
     "bluetooth": "-",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": "1",
     "cpu": "Marvell Armada 385 88F6820",
     "cpucores": "2",
@@ -95676,7 +95676,7 @@
     ],
     "jtag": "Yes",
     "ledcount": "12",
-    "model": "Omnia",
+    "model": "Turris Omnia",
     "modem": "-",
     "oemdevicehomepageurl": "https://www.turris.cz/en/omnia/",
     "owrt_forum_topic_url": null,
@@ -101758,6 +101758,105 @@
       "none"
     ],
     "whereavailable": null,
+    "wikideviurl": null
+  },
+  {
+    "deviceid": "cz.nic:cz.nic_turris_omnia_ng",
+    "audioports": [
+      "-"
+    ],
+    "availability": "Available 2026",
+    "bluetooth": "-",
+    "bootloader": "U-Boot",
+    "brand": "CZ.NIC",
+    "buttoncount": null,
+    "cpu": "Qualcomm IPQ9574",
+    "cpucores": "4",
+    "cpumhz": "2200",
+    "commentinstallation": null,
+    "commentrecovery": null,
+    "comments": "Not supported by OpenWrt yet. The stock Turris OS is based on OpenWrt. The Omnia NG Wired is the same router without the Wi-Fi 7 card.",
+    "commentsavports": null,
+    "commentsusbsataports": "M.2 M slot for an NVMe SSD",
+    "commentsnetworkports": "4x 2.5G RJ45 via a QCA8085 PHY and 2x SFP+, all on the CPU, M.2 B slot with 2 SIM slots for an LTE/5G modem",
+    "detachableantennas": "4",
+    "devicepage": null,
+    "devicetype": "WiFi Router",
+    "ethernet100mports": "-",
+    "ethernet10gports": "-",
+    "ethernet1gports": "-",
+    "ethernet2_5gports": "4",
+    "ethernet5gports": "-",
+    "fccid": null,
+    "firmwareoemstockurl": null,
+    "firmwareopenwrtinstallurl": null,
+    "firmwareopenwrtupgradeurl": null,
+    "firmwareopenwrtsnapshotinstallurl": null,
+    "firmwareopenwrtsnapshotupgradeurl": null,
+    "flashmb": [
+      "16",
+      "eMMC"
+    ],
+    "forumsearch": [
+      "Omnia NG"
+    ],
+    "gpios": null,
+    "gitsearch": [
+      "Omnia NG"
+    ],
+    "installationmethods": null,
+    "jtag": "Yes",
+    "ledcount": null,
+    "model": "Turris Omnia NG",
+    "modem": "-",
+    "oemdevicehomepageurl": "https://www.turris.com/en/products/omnia-NG/",
+    "owrt_forum_topic_url": null,
+    "outdoor": "No",
+    "packagearchitecture": "aarch64_cortex-a53",
+    "phoneports": [
+      "-"
+    ],
+    "picture": null,
+    "powersupply": "12 VDC via barrel, 90 W power supply",
+    "rammb": "2048",
+    "recoverymethods": null,
+    "sataports": "-",
+    "sfp_ports": "-",
+    "sfp_plus_ports": "2",
+    "serial": "Yes",
+    "serialconnectionparameters": "115200 / 8N1",
+    "serialconnectionvoltage": "3.3",
+    "subtarget": "ipq95xx",
+    "supportedcurrentrel": "-",
+    "supportedsincecommit": null,
+    "supportedsincerel": "-",
+    "switch": "-",
+    "target": "qualcommbe",
+    "usbports": [
+      "2x 3.0"
+    ],
+    "unsupported_functions": null,
+    "vlan": null,
+    "version": [
+      "CZ66NIC11"
+    ],
+    "videoports": [
+      "-"
+    ],
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax/be",
+    "wlan60ghz": "ax/be",
+    "wlan600ghz": "-",
+    "wlancomments": "QCN5124 on the board for 2.4 GHz, Noni 56M2-B card (QCN6274) in the M.2 E slot for 5 and 6 GHz",
+    "wlanhardware": [
+      "Qualcomm QCN5124",
+      "Qualcomm QCN6274 (M.2)"
+    ],
+    "wlandriver": [
+      "ath11k",
+      "ath12k"
+    ],
+    "whereavailable": "turris.com",
     "wikideviurl": null
   },
   {
@@ -129871,7 +129970,7 @@
     "cpumhz": "800",
     "commentinstallation": "Tested only with the Asus-style (XVortex) CFE, from DD-WRT",
     "commentrecovery": "Asus mini-CFE web recovery (XVortex CFE)",
-    "comments": "Support pending: openwrt/openwrt.  See GitHub PR:  https://github.com/openwrt/openwrt/pull/26316",
+    "comments": "Wi-Fi only with the experimental b43-next driver (https://github.com/aleferri/b43-next), outside OpenWrt. Tested only on a v1.0 with the XVortex CFE; v1.1 uses the same firmware (DD-WRT guide), untested; stock Linksys CFE (dual boot) untested; v2 is MediaTek MT7621 (separate device)",
     "commentsavports": null,
     "commentsusbsataports": "USB 3.0 stick present at boot often not detected; replug",
     "commentsnetworkports": null,
@@ -129931,9 +130030,9 @@
     "serialconnectionparameters": null,
     "serialconnectionvoltage": null,
     "subtarget": "generic",
-    "supportedcurrentrel": "-",
-    "supportedsincecommit": "http://-",
-    "supportedsincerel": "-",
+    "supportedcurrentrel": "snapshot",
+    "supportedsincecommit": "https://github.com/openwrt/openwrt/commit/94372472e8fe1029096416521a2925c59ce15837",
+    "supportedsincerel": null,
     "switch": "Broadcom BCM53011 (SoC integrated)",
     "target": "bcm53xx",
     "usbports": [
@@ -177581,10 +177680,10 @@
     "cpumhz": "575",
     "commentinstallation": "For TFTP, rename -factory.bin image to KN-1211_recovery.bin",
     "commentrecovery": "For TFTP, rename -factory.bin image to KN-1211_recovery.bin",
-    "comments": "https://telegra.ph/OpenWrt-for-Keenetic-KN-1211-01-18",
+    "comments": "https://telegra.ph/OpenWrt-for-Keenetic-KN-1211-01-18 ; UART J13 verified at 115200 / 8N1: use GND, RX and TX marked in the PCB photo (GRN means GND); board TX to adapter RX, board RX to adapter TX, common GND; leave VCC disconnected. Working OpenWrt 19.07.7 DTB: LEDs power=GPIO38, Internet=GPIO2, WiFi=GPIO0 (active low); keys WPS=GPIO4, reset=GPIO5, mode=GPIO11 (active low). Boot log identifies MT7628AN ver:1 eco:2 and Winbond w25q256; physical SoC marking is covered by the heatsink.",
     "commentsavports": null,
-    "commentsusbsataports": null,
-    "commentsnetworkports": null,
+    "commentsusbsataports": "USB power: GPIO37, active high (working OpenWrt 19.07.7 device tree).",
+    "commentsnetworkports": "Working external OpenWrt 19.07.7: switch0 ports 1/2/3 LAN, port 0 WAN, CPU port 6.",
     "detachableantennas": "-",
     "devicepage": null,
     "devicetype": "WiFi Router",
@@ -177599,7 +177698,7 @@
       "https://inf.labz.ru/keenetic/KN-1211-OpenWrt.zip"
     ],
     "firmwareopenwrtupgradeurl": [
-      "https://inf.labz.ru/keenetic/openwrt-19.07.5-ramips-mt76x8-keenetic_kn-1211-squashfs-sysupgrade.bin"
+      "https://github.com/temi4/openwrt-keenetic-kn1211/releases/tag/v25.12.6-kn1211-r1"
     ],
     "firmwareopenwrtsnapshotinstallurl": null,
     "firmwareopenwrtsnapshotupgradeurl": null,
@@ -177629,7 +177728,7 @@
       "-"
     ],
     "picture": [
-      "media:example:genericrouter1.png"
+      "media:keenetic:kn-1211_pcb_uart.jpg"
     ],
     "powersupply": "12 VDC",
     "rammb": "64",
@@ -188732,7 +188831,7 @@
     "oemdevicehomepageurl": "https://www.8devices.com/products/kiwi",
     "owrt_forum_topic_url": null,
     "outdoor": "No",
-    "packagearchitecture": "mipsel_24kc",
+    "packagearchitecture": "aarch64_cortex-a53",
     "phoneports": [
       "-"
     ],
@@ -212687,7 +212786,7 @@
       "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/openwrt-25.12.6-mediatek-filogic-zbtlink_zbt-z8106ax-s-squashfs-sysupgrade.bin"
     ],
     "firmwareopenwrtsnapshotinstallurl": [
-      "httphttps://downloads.openwrt.org/snapshots/targets/mediatek/filogic/openwrt-mediatek-filogic-zbtlink_zbt-z8106ax-s-squashfs-factory.bin"
+      "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/openwrt-mediatek-filogic-zbtlink_zbt-z8106ax-s-squashfs-factory.bin"
     ],
     "firmwareopenwrtsnapshotupgradeurl": [
       "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/openwrt-mediatek-filogic-zbtlink_zbt-z8106ax-s-squashfs-sysupgrade.bin"
@@ -221084,7 +221183,7 @@
     "commentsusbsataports": "-",
     "commentsnetworkports": null,
     "detachableantennas": "-",
-    "devicepage": null,
+    "devicepage": "toh:ubiquiti:unifi_usw_pro_max_16_poe",
     "devicetype": "Switch",
     "ethernet100mports": "-",
     "ethernet10gports": "-",
@@ -221096,13 +221195,11 @@
     ],
     "firmwareoemstockurl": null,
     "firmwareopenwrtinstallurl": null,
-    "firmwareopenwrtupgradeurl": [
+    "firmwareopenwrtupgradeurl": null,
+    "firmwareopenwrtsnapshotinstallurl": null,
+    "firmwareopenwrtsnapshotupgradeurl": [
       "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/openwrt-realtek-rtl930x-ubnt_usw-pro-max-16-poe-squashfs-sysupgrade.bin"
     ],
-    "firmwareopenwrtsnapshotinstallurl": [
-      "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/openwrt-realtek-rtl930x-ubnt_usw-pro-max-16-poe-squashfs-sysupgrade.bin"
-    ],
-    "firmwareopenwrtsnapshotupgradeurl": null,
     "flashmb": [
       "32"
     ],
@@ -234703,7 +234800,7 @@
     "availability": "Available 2025",
     "bluetooth": "-",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": null,
     "cpu": "Marvell Armada 3720 88F3720",
     "cpucores": "2",
@@ -234752,7 +234849,7 @@
     ],
     "jtag": null,
     "ledcount": null,
-    "model": "MOX",
+    "model": "Turris MOX",
     "modem": "-",
     "oemdevicehomepageurl": "https://www.turris.com/en/products/mox/",
     "owrt_forum_topic_url": null,
@@ -234816,7 +234913,7 @@
     "availability": "Available 2025",
     "bluetooth": "4.2",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": null,
     "cpu": "Marvell Armada 3720 88F3720",
     "cpucores": "2",
@@ -234865,7 +234962,7 @@
     ],
     "jtag": null,
     "ledcount": null,
-    "model": "MOX",
+    "model": "Turris MOX",
     "modem": "-",
     "oemdevicehomepageurl": "https://www.turris.com/en/products/mox/",
     "owrt_forum_topic_url": null,
@@ -234929,7 +235026,7 @@
     "availability": "Available 2025",
     "bluetooth": "-",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": null,
     "cpu": "Marvell Armada 3720 88F3720",
     "cpucores": "2",
@@ -234978,7 +235075,7 @@
     ],
     "jtag": null,
     "ledcount": null,
-    "model": "Shield",
+    "model": "Turris Shield",
     "modem": "-",
     "oemdevicehomepageurl": "https://docs.turris.cz/hw/shield/shield/",
     "owrt_forum_topic_url": null,
@@ -235041,7 +235138,7 @@
     "availability": "Available 2025",
     "bluetooth": "-",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": null,
     "cpu": "Marvell Armada 3720 88F3720",
     "cpucores": "2",
@@ -235090,7 +235187,7 @@
     ],
     "jtag": null,
     "ledcount": null,
-    "model": "MOX",
+    "model": "Turris MOX",
     "modem": "-",
     "oemdevicehomepageurl": "https://www.turris.com/en/products/mox/",
     "owrt_forum_topic_url": null,
@@ -235152,7 +235249,7 @@
     "availability": "Available 2025",
     "bluetooth": "-",
     "bootloader": "U-Boot",
-    "brand": "Turris CZ.NIC",
+    "brand": "CZ.NIC",
     "buttoncount": null,
     "cpu": "Marvell Armada 3720 88F3720",
     "cpucores": "2",
@@ -235201,7 +235298,7 @@
     ],
     "jtag": null,
     "ledcount": null,
-    "model": "MOX",
+    "model": "Turris MOX",
     "modem": "-",
     "oemdevicehomepageurl": "https://www.turris.com/en/products/mox/",
     "owrt_forum_topic_url": null,
@@ -252175,7 +252272,7 @@
     "brand": "TP-Link",
     "buttoncount": "1",
     "cpu": "Qualcomm IPQ4019",
-    "cpucores": "2",
+    "cpucores": "4",
     "cpumhz": "717",
     "commentinstallation": null,
     "commentrecovery": null,
@@ -252843,6 +252940,118 @@
     "whereavailable": null,
     "wikideviurl": [
       "https://wikidevi.wi-cat.ru/TP-LINK_TL-WR941ND_v5.x"
+    ]
+  },
+  {
+    "deviceid": "tp-link:tp-link_er605_1",
+    "audioports": [
+      "-"
+    ],
+    "availability": "Discontinued 2023",
+    "bluetooth": "-",
+    "bootloader": "U-Boot",
+    "brand": "TPLink",
+    "buttoncount": "1",
+    "cpu": "MediaTek MT7621AT",
+    "cpucores": "2",
+    "cpumhz": "880",
+    "commentinstallation": null,
+    "commentrecovery": null,
+    "comments": "Also sometimes listed as the TL-R605.",
+    "commentsavports": "-",
+    "commentsusbsataports": "-",
+    "commentsnetworkports": null,
+    "detachableantennas": "-",
+    "devicepage": null,
+    "devicetype": "Router",
+    "ethernet100mports": "-",
+    "ethernet10gports": "-",
+    "ethernet1gports": "5",
+    "ethernet2_5gports": "-",
+    "ethernet5gports": "-",
+    "fccid": null,
+    "firmwareoemstockurl": "https://support.omadanetworks.com/us/product/oc200/v1/?resourceType=download",
+    "firmwareopenwrtinstallurl": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-tplink_er605-v1-initramfs-kernel.bin"
+    ],
+    "firmwareopenwrtupgradeurl": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-tplink_er605-v1-squashfs-sysupgrade.bin"
+    ],
+    "firmwareopenwrtsnapshotinstallurl": [
+      "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/openwrt-ramips-mt7621-tplink_er605-v1-initramfs-kernel.bin"
+    ],
+    "firmwareopenwrtsnapshotupgradeurl": [
+      "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/openwrt-ramips-mt7621-tplink_er605-v1-squashfs-sysupgrade.bin"
+    ],
+    "flashmb": [
+      "16"
+    ],
+    "forumsearch": [
+      "ER605"
+    ],
+    "gpios": "-",
+    "gitsearch": [
+      "ER605"
+    ],
+    "installationmethods": [
+      "U-Boot web recovery"
+    ],
+    "jtag": "No",
+    "ledcount": "4",
+    "model": "ER605",
+    "modem": "-",
+    "oemdevicehomepageurl": "https://support.omadanetworks.com/us/product/oc200/v1/",
+    "owrt_forum_topic_url": null,
+    "outdoor": "No",
+    "packagearchitecture": "mipsel_24kc",
+    "phoneports": [
+      "-"
+    ],
+    "picture": [
+      "media:tplink:er605-v1:tp-link_er605_v1_glamourshot.png"
+    ],
+    "powersupply": "9 V/0.85",
+    "rammb": "128",
+    "recoverymethods": [
+      "unknown"
+    ],
+    "sataports": "-",
+    "sfp_ports": "-",
+    "sfp_plus_ports": "-",
+    "serial": "Yes",
+    "serialconnectionparameters": "115200 / 8N1",
+    "serialconnectionvoltage": "3.3",
+    "subtarget": "mt7621",
+    "supportedcurrentrel": "25.12.4",
+    "supportedsincecommit": "https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=d63c0ed825ecd3ea427fe7aba6e6518931bc7845",
+    "supportedsincerel": "25.12.0",
+    "switch": "MediaTek MT7621AT",
+    "target": "ramips",
+    "usbports": [
+      "-"
+    ],
+    "unsupported_functions": null,
+    "vlan": "Yes",
+    "version": [
+      "v1",
+      "v1.0",
+      "v1.6"
+    ],
+    "videoports": [
+      "-"
+    ],
+    "wlan24ghz": null,
+    "wlan50ghz": null,
+    "wlan60ghz": "-",
+    "wlan600ghz": "-",
+    "wlancomments": null,
+    "wlanhardware": null,
+    "wlandriver": [
+      "none"
+    ],
+    "whereavailable": null,
+    "wikideviurl": [
+      "https://wikidevi.wi-cat.ru/TP-LINK_Omada_ER605_v1"
     ]
   },
   {
@@ -263959,7 +264168,7 @@
     "bootloader": "U-Boot",
     "brand": "TP-Link",
     "buttoncount": "2",
-    "cpu": "IPQ5018",
+    "cpu": "Qualcomm IPQ5018",
     "cpucores": "2",
     "cpumhz": "1000",
     "commentinstallation": null,
@@ -263967,7 +264176,7 @@
     "comments": null,
     "commentsavports": "-",
     "commentsusbsataports": "-",
-    "commentsnetworkports": null,
+    "commentsnetworkports": "Realtek RTL8221B 2.5Gbe Phy",
     "detachableantennas": "-",
     "devicepage": "toh:tp-link:archer_ax55_v1",
     "devicetype": "WiFi Router",
@@ -264000,7 +264209,9 @@
     "model": "AX55 Pro",
     "modem": "-",
     "oemdevicehomepageurl": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55-pro/",
-    "owrt_forum_topic_url": null,
+    "owrt_forum_topic_url": [
+      "https://forum.openwrt.org/t/adding-openwrt-support-for-tp-link-archer-ax55-pro-v1-eu/254953"
+    ],
     "outdoor": "No",
     "packagearchitecture": "aarch64_cortex-a53",
     "phoneports": [
@@ -264009,7 +264220,7 @@
     "picture": [
       "media:example:genericrouter1.png"
     ],
-    "powersupply": "12 VDC, 3.5 A",
+    "powersupply": "12 VDC, 3.5A via barrel",
     "rammb": "512",
     "recoverymethods": [
       "U-Boot TFTP recovery"
@@ -264024,7 +264235,7 @@
     "supportedcurrentrel": "-",
     "supportedsincecommit": null,
     "supportedsincerel": null,
-    "switch": null,
+    "switch": "Realtek RTL8367S",
     "target": "qualcommax",
     "usbports": [
       "1x 3.0"
@@ -264043,7 +264254,8 @@
     "wlan600ghz": "-",
     "wlancomments": null,
     "wlanhardware": [
-      "IPQ5018 + QCN6122"
+      "Qualcomm IPQ5018",
+      "Qualcomm QCN6122"
     ],
     "wlandriver": [
       "ath11k"
@@ -298588,13 +298800,13 @@
     "cpucores": "1",
     "cpumhz": "1300",
     "commentinstallation": null,
-    "commentrecovery": null,
+    "commentrecovery": "U-Boot boots the bank selected by the environment variable",
     "comments": null,
     "commentsavports": "-",
     "commentsusbsataports": "-",
     "commentsnetworkports": null,
     "detachableantennas": "-",
-    "devicepage": null,
+    "devicepage": "toh:zyxel:nas326",
     "devicetype": "NAS",
     "ethernet100mports": "-",
     "ethernet10gports": "-",
@@ -298633,7 +298845,9 @@
     "model": "NAS326",
     "modem": "-",
     "oemdevicehomepageurl": "https://web.archive.org/web/20171021224550/http://www.zyxel.com/products_services/nas326.shtml?t=p",
-    "owrt_forum_topic_url": null,
+    "owrt_forum_topic_url": [
+      "https://forum.openwrt.org/t/support-openwrt-for-zyxel-nas326/246114/5"
+    ],
     "outdoor": "No",
     "packagearchitecture": "arm_cortex-a9_vfpv3-d16",
     "phoneports": [
@@ -298645,7 +298859,7 @@
     "powersupply": "12 VDC, 5A",
     "rammb": "512",
     "recoverymethods": [
-      "unknown"
+      "see devicepage"
     ],
     "sataports": "2",
     "sfp_ports": "-",
@@ -300801,6 +301015,115 @@
     "wikideviurl": [
       "https://wikidevi.wi-cat.ru/ZyXEL_GS1920-24HP"
     ]
+  },
+  {
+    "deviceid": "zyxel:zyxel_ex820v_v1",
+    "audioports": [
+      "-"
+    ],
+    "availability": "Available 2022",
+    "bluetooth": "-",
+    "bootloader": "U-Boot",
+    "brand": "TP-Link",
+    "buttoncount": "2",
+    "cpu": "MediaTek MT7986A",
+    "cpucores": "4",
+    "cpumhz": "2000",
+    "commentinstallation": null,
+    "commentrecovery": null,
+    "comments": null,
+    "commentsavports": "-",
+    "commentsusbsataports": "-",
+    "commentsnetworkports": "2.5GbE's are MaxLinear GPY211C",
+    "detachableantennas": "-",
+    "devicepage": "toh:tp-link:ex820v_v1",
+    "devicetype": "WiFi Router",
+    "ethernet100mports": "-",
+    "ethernet10gports": "-",
+    "ethernet1gports": "3",
+    "ethernet2_5gports": "2",
+    "ethernet5gports": "-",
+    "fccid": null,
+    "firmwareoemstockurl": null,
+    "firmwareopenwrtinstallurl": null,
+    "firmwareopenwrtupgradeurl": null,
+    "firmwareopenwrtsnapshotinstallurl": [
+      "https://downloads.openwrt.org/snapshots//targets/mediatek/filogic/openwrt-mediatek-filogic-tplink_ex820v-initramfs-kernel.bin"
+    ],
+    "firmwareopenwrtsnapshotupgradeurl": [
+      "https://downloads.openwrt.org/snapshots//targets/mediatek/filogic/openwrt-mediatek-filogic-tplink_ex820v-squashfs-sysupgrade.bin"
+    ],
+    "flashmb": [
+      "128"
+    ],
+    "forumsearch": [
+      "EX820v"
+    ],
+    "gpios": null,
+    "gitsearch": [
+      "EX820v"
+    ],
+    "installationmethods": [
+      "U-Boot TFTP + serial recovery"
+    ],
+    "jtag": "Yes",
+    "ledcount": "12",
+    "model": "EX820v",
+    "modem": "-",
+    "oemdevicehomepageurl": "https://www.tp-link.com/nordic/service-provider/wifi-router/ex820v/",
+    "owrt_forum_topic_url": null,
+    "outdoor": "No",
+    "packagearchitecture": "aarch64_cortex-a53",
+    "phoneports": [
+      "-"
+    ],
+    "picture": [
+      "media:example:genericrouter1.png"
+    ],
+    "powersupply": "12 VDC, 2.5 A",
+    "rammb": "512",
+    "recoverymethods": [
+      "U-Boot TFTP + serial recovery"
+    ],
+    "sataports": "-",
+    "sfp_ports": "-",
+    "sfp_plus_ports": "-",
+    "serial": "Yes",
+    "serialconnectionparameters": "115200 / 8N1",
+    "serialconnectionvoltage": "3.3",
+    "subtarget": "filogic",
+    "supportedcurrentrel": "snapshot",
+    "supportedsincecommit": "https://git.openwrt.org/openwrt/openwrt/commit/?id=ec116e3b3e7ad049828609eaf86887efb4d6922e",
+    "supportedsincerel": null,
+    "switch": "MediaTek MT7531",
+    "target": "mediatek",
+    "usbports": [
+      "1x 3.0"
+    ],
+    "unsupported_functions": [
+      "VoIP ports"
+    ],
+    "vlan": "Yes",
+    "version": [
+      "v1"
+    ],
+    "videoports": [
+      "-"
+    ],
+    "wlan24ghz": "b/g/n/ax",
+    "wlan50ghz": "a/n/ac/ax",
+    "wlan60ghz": "-",
+    "wlan600ghz": "-",
+    "wlancomments": null,
+    "wlanhardware": [
+      "MediaTek  MT7986A",
+      "MT7975"
+    ],
+    "wlandriver": [
+      "mt76"
+    ],
+    "whereavailable": null,
+    "wikideviurl": null
   },
   {
     "deviceid": "zyxel:zyxel_gs1900-16",
@@ -324028,7 +324351,7 @@
     "serialconnectionparameters": "115200 / 8N1",
     "serialconnectionvoltage": null,
     "subtarget": "mt7621",
-    "supportedcurrentrel": "25.12.2",
+    "supportedcurrentrel": "25.12.6",
     "supportedsincecommit": "https://git.openwrt.org/?p=openwrt/openwrt.git;a=commit;h=52f2d7d2a9dc3e142bb957462a30806eb5cebaf4",
     "supportedsincerel": "19.07.0",
     "switch": "MediaTek MT7621AT",
@@ -337491,6 +337814,123 @@
     "whereavailable": null,
     "wikideviurl": [
       "https://wikidevi.wi-cat.ru/Buffalo_WSR-2533DHP2"
+    ]
+  },
+  {
+    "deviceid": "buffalo:buffalo_wsr-1166dd",
+    "audioports": [
+      "-"
+    ],
+    "availability": "Discontinued 2026",
+    "bluetooth": "-",
+    "bootloader": "U-Boot",
+    "brand": "Buffalo",
+    "buttoncount": "4",
+    "cpu": "MediaTek MT7621A",
+    "cpucores": "2",
+    "cpumhz": "880",
+    "commentinstallation": null,
+    "commentrecovery": null,
+    "comments": "Identical to WSR-1166DHP, same FCC ID",
+    "commentsavports": null,
+    "commentsusbsataports": null,
+    "commentsnetworkports": null,
+    "detachableantennas": "-",
+    "devicepage": "toh:buffalo:wsr-1166dhp",
+    "devicetype": "WiFi Router",
+    "ethernet100mports": "-",
+    "ethernet10gports": "-",
+    "ethernet1gports": "5",
+    "ethernet2_5gports": "-",
+    "ethernet5gports": "-",
+    "fccid": [
+      "https://fcc.io/FDI/000000028"
+    ],
+    "firmwareoemstockurl": "https://buffaloamericas.com/support/downloads/airstation-ac1200-dd-wrt-nxt-wireless-router",
+    "firmwareopenwrtinstallurl": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-buffalo_wsr-1166dhp-initramfs-kernel.bin"
+    ],
+    "firmwareopenwrtupgradeurl": [
+      "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-buffalo_wsr-1166dhp-squashfs-sysupgrade.bin"
+    ],
+    "firmwareopenwrtsnapshotinstallurl": [
+      "https://downloads.openwrt.org/snapshots//targets/ramips/mt7621/openwrt-ramips-mt7621-buffalo_wsr-1166dhp-initramfs-kernel.bin"
+    ],
+    "firmwareopenwrtsnapshotupgradeurl": [
+      "https://downloads.openwrt.org/snapshots//targets/ramips/mt7621/openwrt-ramips-mt7621-buffalo_wsr-1166dhp-squashfs-sysupgrade.bin"
+    ],
+    "flashmb": [
+      "16"
+    ],
+    "forumsearch": [
+      "WSR-1166DD"
+    ],
+    "gpios": null,
+    "gitsearch": [
+      "WSR-1166DD"
+    ],
+    "installationmethods": [
+      "Telnet",
+      "see devicepage",
+      "see forum"
+    ],
+    "jtag": "Yes",
+    "ledcount": "4",
+    "model": "WSR-1166DD",
+    "modem": "-",
+    "oemdevicehomepageurl": null,
+    "owrt_forum_topic_url": [
+      "https://forum.openwrt.org/viewtopic.php?id=62413"
+    ],
+    "outdoor": "No",
+    "packagearchitecture": "mipsel_24kc",
+    "phoneports": [
+      "-"
+    ],
+    "picture": [
+      "media:example:genericrouter1.png"
+    ],
+    "powersupply": "12 VDC, 1.5A via barrel",
+    "rammb": "128",
+    "recoverymethods": [
+      "U-Boot TFTP + serial recovery"
+    ],
+    "sataports": "-",
+    "sfp_ports": "-",
+    "sfp_plus_ports": "-",
+    "serial": "Yes",
+    "serialconnectionparameters": "57600 / 8N1",
+    "serialconnectionvoltage": "3.3",
+    "subtarget": "mt7621",
+    "supportedcurrentrel": "25.12.6",
+    "supportedsincecommit": "https://git.lede-project.org/?p=source.git;a=commit;h=0371dabc1347fd902b1a62b050dbe56064d23567",
+    "supportedsincerel": "15.05",
+    "switch": "MediaTek MT7621A",
+    "target": "ramips",
+    "usbports": [
+      "-"
+    ],
+    "unsupported_functions": null,
+    "vlan": "Yes",
+    "version": null,
+    "videoports": [
+      "-"
+    ],
+    "wlan24ghz": "b/g/n",
+    "wlan50ghz": "a/n/ac",
+    "wlan60ghz": "-",
+    "wlan600ghz": "-",
+    "wlancomments": "2x2:2 MIMO both channels",
+    "wlanhardware": [
+      "MediaTek MT7612E",
+      "MediaTek MT7603E"
+    ],
+    "wlandriver": [
+      "mt76"
+    ],
+    "whereavailable": null,
+    "wikideviurl": [
+      "https://wikidevi.wi-cat.ru/Buffalo_WSR-1166DHP"
     ]
   },
   {
